@@ -1,0 +1,220 @@
+
+/* .PrivacyPolicyMainContainer {
+  margin-top: 2rem;
+  padding: 2rem 8rem;
+  font-family: "Segoe UI", sans-serif;
+  background-color: #fff;
+}
+  .PrivacyPolicyMainContainer {
+    padding: 2rem 5rem;
+    margin-top: 0;
+  }
+
+   .PrivacyPolicyMainContainer {
+    padding: 2rem 1rem;
+  } */
+
+/*  */
+
+.PrivacyPolicyMainContainer {
+  margin-top: 2rem;
+  padding: 2rem 8rem;
+  font-family: "Segoe UI", sans-serif;
+  background-color: #fff;
+}
+  .PrivacyPolicyMainContainer {
+    padding: 2rem 5rem;
+    margin-top: 0;
+  }
+
+   .PrivacyPolicyMainContainer {
+    padding: 2rem 1rem;
+  }
+/*  */
+
+ 
+
+
+      .PrivacyPolicyContentWrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.PrivacyPolicyCard {
+    /* display: flex; */
+    /* gap: 10px; */
+    /* align-items: flex-start; */
+    background-color:#f5f7f7;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 4px 12px rgba(28, 122, 118, 0.6);
+    max-width: 1400px;
+}
+
+/* Responsive Design */
+@media (max-width: 968px) {
+    .PrivacyPolicyCard {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 768px) {
+    .PrivacyPolicyCard {
+        padding: 20px;
+        gap: 25px;
+    }
+}
+
+a{
+  text-decoration: none;
+  color: rgb(37, 173, 162);
+}
+.email-link{
+  margin-left: 5px;
+  /* text-decoration: none; */
+}
+
+/* new for body style  */
+
+/* ===== Privacy Policy Page Styles ===== */
+/* .PrivacyPolicyCard {
+  background-color: #f5f6fa;
+  padding: 40px 0;
+  display: flex;
+  justify-content: center;
+  font-family: "Roboto", Arial, sans-serif;
+} */
+
+/* .PrivacyPolicyCard  {
+  width: 90%;
+  max-width: 1000px;
+  background: #ffffff;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  padding: 40px;
+  line-height: 1.8;
+  color: #333;
+} */
+
+ .content {
+  margin-bottom: 40px;
+}
+
+ /* .intro-text p {
+  font-size: 15px;
+  margin-bottom: 16px;
+  text-align: justify;
+} */
+
+ /* .section {
+  margin-top: 35px;
+} */
+
+ /* .section h2 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #0b4da2;
+  margin-bottom: 12px;
+  text-transform: uppercase;
+  border-bottom: 2px solid #e0e0e0;
+  padding-bottom: 5px;
+} */
+/* 
+ .section p {
+  font-size: 15px;
+  margin-bottom: 14px;
+  text-align: justify;
+} */
+
+ .grievance-box {
+  background-color: #f9fafc;
+  border-left: 4px solid #0b4da2;
+  padding: 15px 20px;
+  margin-top: 15px;
+  border-radius: 6px;
+}
+
+ .grievance-box p {
+  margin-bottom: 8px;
+}
+
+ .grievance-box a {
+  color: #0b4da2;
+  text-decoration: none;
+}
+
+ .grievance-box a:hover {
+  text-decoration: underline;
+}
+
+ .footer-policy {
+  text-align: center;
+  margin-top: 30px;
+  border-top: 1px solid #e0e0e0;
+  padding-top: 15px;
+}
+
+ .footer-policy p {
+  font-size: 14px;
+  color: #777;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+   .container {
+    padding: 25px 20px;
+  }
+
+   /* .section h2 {
+    font-size: 16px;
+  } */
+
+   /* .intro-text p,
+   .section p {
+    font-size: 14px;
+  } */
+}
+
+.container{
+    margin-top: 23px;
+    margin-bottom: 21px;
+    padding-bottom: 5px;
+}
+
+/* add extra css for beauty */
+
+
+.privacy-policy-intro {
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    font-size: 14px;
+    text-align: justify;
+}
+
+
+.privacy-policy-heading {
+    color: #333;
+    font-size: 16px;
+    margin-top: 25px;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.privacy-policy-text {
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    font-size: 14px;
+    text-align: justify;
+}
+.special-text{
+  color: black !important; 
+}
+
+/* heading underlined  */
+ .privacy-policy .ourpackageTitle::after {
+ 
+    background-color: white ;
+}
+

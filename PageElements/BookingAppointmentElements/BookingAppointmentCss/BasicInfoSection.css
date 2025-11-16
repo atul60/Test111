@@ -1,0 +1,51 @@
+.rbdBasicInfo-container {
+  background: #F8F9FA;
+  padding: 1rem 2rem;
+  border-radius: 10px;
+  max-width: 100%;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.05);
+}
+
+.rbdBasicInfo-form {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem 2rem;
+}
+
+.rbdBasicInfo-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.rbdBasicInfo-fullWidth {
+  grid-column: span 3;
+}
+
+.rbdBasicInfo-group label {
+  font-weight: 500;
+  margin-bottom: 0.25rem;
+  font-family: "Merriweather", serif;
+}
+
+.rbdBasicInfo-group input[type="text"],
+.rbdBasicInfo-group input[type="tel"],
+.rbdBasicInfo-group input[type="email"],
+.rbdBasicInfo-group input[type="date"],
+.rbdBasicInfo-group input[type="file"],
+.rbdBasicInfo-group textarea {
+  padding: 0.5rem;
+  border: 1px solid #dddddd;
+  border-radius: 4px;
+  background-color: white;
+}
+
+.rbdBasicInfo-genderGroup {
+  display: flex;
+  flex-direction: column;
+}
+
+.rbdBasicInfo-genderOptions {
+  display: flex;
+  gap: 1rem;
+  padding-top: 0.4rem;
+}

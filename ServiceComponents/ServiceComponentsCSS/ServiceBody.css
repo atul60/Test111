@@ -1,0 +1,139 @@
+.serviceBody-wrapper {
+  display: flex;
+  padding: 2rem 6rem;
+  margin-top: 5rem;
+  gap: 3rem;
+  flex-wrap: wrap;
+}
+
+.left-sidebar {
+  flex: 1;
+  min-width: 280px;
+  max-width: 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.services-box {
+  background-color: #EFF7F5;
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+.consult-box {
+  background-color: #f0fff6;
+  border-radius: 12px;
+  padding: 1.5rem;
+}
+
+.services-box h4,
+.consult-box h4 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.services-box ul {
+  list-style: none;
+  padding: 0;
+}
+
+.services-box li {
+  margin-bottom: 0.8rem;
+}
+
+.services-box a {
+  color: #333;
+  text-decoration: none;
+  display: flex;
+  justify-content: space-between;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+.arrow {
+  display: flex;
+}
+
+.consult-box form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.consult-box input,
+.consult-box select {
+  padding: 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.consult-box button {
+  background-color: #00a48a;
+  color: white;
+  padding: 0.8rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+@media (max-width: 1200px) {
+  .serviceBody-wrapper {
+    flex-direction: column;
+    margin-top: 3rem;
+  }
+  .left-sidebar {
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: row;
+    min-width: 100%;
+    max-width: 100%;
+  }
+  .services-box,
+  .consult-box {
+    width: 50%;
+  }
+  .services-box h4,
+  .consult-box h4 {
+    font-size: 1.3rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .serviceBody-wrapper {
+    padding: 1rem;
+    margin-top: 2rem;
+    gap: 2rem;
+  }
+
+  .left-sidebar {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 2rem;
+  }
+
+  .services-box,
+  .consult-box {
+    width: 90%;
+    padding: 1rem;
+    margin: auto;
+  }
+
+  .services-box h4,
+  .consult-box h4 {
+    font-size: 1.1rem;
+    text-align: center;
+  }
+
+  .services-box a {
+    font-size: 14px;
+  }
+
+  .consult-box input,
+  .consult-box select,
+  .consult-box button {
+    font-size: 14px;
+    padding: 0.7rem;
+  }
+}

@@ -1,0 +1,266 @@
+/* Base Reset */
+body {
+  margin: 0;
+  padding: 0;
+  padding-top: 6rem;
+  font-family: "Noto Serif", serif;
+}
+
+/* ------------------ Main Navbar ------------------ */
+.NavbarDiv {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 1000;
+  display: flex;
+  justify-content: space-around;
+  overflow: hidden;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: rgb(255, 255, 255);
+  /* backdrop-filter: blur(10px); */
+  transition: top 0.2s ease, background-color 0.3s ease;
+  color: black;
+  font-weight: 700;
+}
+
+.atthetop {
+  background-color: transparent;
+  backdrop-filter: blur(0px);
+  color: white;
+}
+
+/* Hidden when scrolling down */
+.NavbarDiv.navbar-hidden {
+  top: -100px;
+}
+
+.navbar-hidden {
+  top: -100px;
+}
+
+/* Optional style tweak while scrolling */
+.NavbarDiv.navbar-scrolled {
+  background-color: rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+.leftNavSection {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.logoSection img {
+  height: 60px;
+  object-fit: contain;
+  margin-right: 3rem;
+}
+
+.playStoreSection .buttons {
+  display: flex;
+  gap: 1rem;
+}
+
+.playStoreSection img {
+  height: 2rem;
+  transition: transform 0.3s ease;
+}
+
+.playStoreSection img:hover {
+  transform: scale(1.05);
+}
+
+.contactSection {
+  display: flex;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  margin-left: 2rem;
+  align-items: center;
+}
+
+.contactSection .phoneNumbers p,
+.contactSection .mailId p {
+  margin: 0;
+  color: #333;
+  font-weight: 500;
+}
+
+.phoneNumbers {
+  margin-right: 2rem;
+}
+
+.rightNavSection {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin-right: 4rem;
+}
+
+.rightButtonSection button {
+  position: relative;
+  padding: 14px 16px;
+  background-color: #0fb7a4;
+  color: #fff;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  overflow: hidden;
+  z-index: 1;
+  transition: background-color 0.3s ease;
+  transition: transform 0.3s ease;
+}
+
+.rightButtonSection button::after {
+  content: "";
+  position: absolute;
+  height: 100%;
+  width: 0;
+  top: 0;
+  left: 50%;
+  background: #0b9a8a;
+  border-radius: 50px;
+  z-index: 0; 
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.4s ease;
+}
+
+.rightButtonSection button:hover::after {
+  width: 100%;
+  left: 0;
+  opacity: 1;
+  visibility: visible;
+}
+
+.btn-text {
+  position: relative;
+  z-index: 2;
+  /* display: flex;
+  align-items: center;
+  gap: 5px; */
+}
+
+.rightButtonSection button:hover {
+  transform: translateY(-3px);
+}
+
+.rightLeftSection {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.barDiv {
+  color: red;
+  height: 2rem;
+  border: 0.1px solid black;
+  margin: 0 1rem;
+  cursor: auto;
+}
+.mailId {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.mailId p,
+.phoneNumbers p {
+  font-size: 1.1rem;
+}
+
+@media (max-width: 1200px) {
+   .contactSection {
+    display: none;
+  }
+}
+
+@media (max-width: 1350px) {
+  .contactSection {
+    display: none;
+  }
+}
+
+
+@media (max-width: 991.78px) {
+  .NavbarDiv {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1rem;
+    width: 50%;
+    background:none;
+    display: none;
+  }
+
+  .leftNavSection {
+    width: 100%;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .logoSection img {
+    height: 25px;
+    margin-right: 1rem;
+  }
+
+  .playStoreSection .buttons {
+    /* flex-direction: row;
+    gap: 0.5rem; */
+    display: none;
+  }
+
+  .playStoreSection img {
+    height: 1.6rem;
+  }
+
+  .rightNavSection {
+    /* width: 100%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem; */
+    display: none;
+  }
+
+  .contactSection {
+    flex-direction: column;
+    align-items: flex-start;
+    margin-left: 0;
+    gap: 0.2rem;
+  }
+
+  .mailId p,
+  .phoneNumbers p {
+    font-size: 0.95rem;
+  }
+
+  .rightButtonSection {
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+  }
+
+  .rightButtonSection button {
+    width: 100%;
+    font-size: 1rem;
+    padding: 0.8rem;
+  }
+
+  .rightLeftSection {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .barDiv {
+    display: none;
+  }
+}
+

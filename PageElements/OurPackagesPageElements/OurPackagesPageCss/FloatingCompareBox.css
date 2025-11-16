@@ -1,0 +1,70 @@
+.floatingCompareBox {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  background-color: white;
+  border: 1px solid #ccc;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  z-index: 9999;
+  max-width: 295px;
+}
+
+.floatingCompareBox h4 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1rem;
+  color: #333;
+}
+
+.floatingCompareBox ul {
+  list-style-type: disc;
+  padding-left: 1.2rem;
+  margin: 0 0 0.5rem 0;
+  max-height: 100px;
+  overflow-y: auto;
+}
+
+.floatingCompareBox button {
+  padding: 0.5rem 1rem;
+}
+
+@media (max-width: 430px) {
+  .floatingCompareBox {
+    left: 10px;
+    right: 10px;
+    bottom: 70px !important;
+    max-width: none;
+    padding: 0.75rem;
+    border-radius: 6px;
+  }
+}
+
+@media (max-width: 768px) {
+  .floatingCompareBox h2 {
+    font-size: 17px;
+  }
+  .floatingCompareBox {
+    left: 10px;
+    right: 10px;
+    bottom: 10px;
+    /* max-width: none; */
+    padding: 0.75rem;
+    border-radius: 6px;
+  }
+
+  .floatingCompareBox h4 {
+    font-size: 0.9rem;
+  }
+
+  .floatingCompareBox ul {
+    max-height: 80px;
+    font-size: 0.85rem;
+  }
+
+  .floatingCompareBox button {
+    width: 100%;
+    font-size: 0.9rem;
+    /* padding: 0.5rem; */
+  }
+}

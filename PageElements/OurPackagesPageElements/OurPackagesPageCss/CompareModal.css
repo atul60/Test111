@@ -1,0 +1,225 @@
+.compareModalBackdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+}
+
+.compareModal {
+  background: #fff;
+  padding: 1rem;
+  border-radius: 10px;
+  max-width: 90%;
+  max-height: 80%;
+  overflow: auto;
+}
+
+.compareModal table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.compareModal th,
+.compareModal td {
+  border: 1px solid #ccc;
+  padding: 0.5rem;
+  text-align: center;
+}
+
+.closeBtn {
+  float: right;
+  background: none;
+  color: gray;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+.closeBtn:hover {
+  color: rgb(106, 106, 106);
+}
+
+.compareModal table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.compareModal th,
+.compareModal td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: center;
+}
+
+.compareModal tbody tr:nth-child(even) {
+  background-color: #ddfffc;
+}
+
+.compareModal tbody tr:nth-child(odd) {
+  background-color: #ffffff;
+}
+
+.compareModal th {
+  background-color: #21c1b3;
+  color: white;
+}
+
+.filterButtonsContainer {
+  display: flex;
+  gap: 0;
+  align-items: center;
+}
+
+.filterButtonsContainer button {
+  padding: 6px 16px;
+  border: 1px solid #21c1b3;
+  background-color: white;
+  color: #21c1b3;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: 0.3s;
+  height: 2rem;
+}
+.filterButtonsContainer .activeFilterBtn {
+  background-color: #21c1b3;
+  color: white;
+  font-weight: 500;
+}
+.helpIcon {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  color: #21c1b3;
+  margin-left: 0.5rem;
+}
+
+.helpPopupBackdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.4);
+  z-index: 999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.helpPopup {
+  background-color: #fff;
+  padding: 2rem;
+  width: 400px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+  position: relative;
+}
+
+.helpPopup .closeBtn {
+  color: gray;
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  z-index: 9999;
+}
+
+.helpPopup h3 {
+  margin-bottom: 1rem;
+}
+
+/* .helpIcon {
+  margin-left: auto;
+} */
+
+.bookNowBtn {
+  padding: 6px 12px;
+  margin-top: 0 !important;
+}
+
+@media(max-width: 430){
+
+}
+
+@media (max-width: 768px) {
+  .compareModalBackdrop{
+    width: 100%;
+    max-width: 100%;
+    margin: auto;
+  }
+  .compareModal {
+    width: 90%;
+    max-height: 85%;
+    padding: 1rem 0.5rem;
+    font-size: 14px;
+    margin: auto;
+  }
+
+  .compareModal table {
+    font-size: 12px;
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+
+  .compareModal th,
+  .compareModal td {
+    padding: 6px;
+  }
+
+  .closeBtn {
+    font-size: 18px;
+    padding: 4px 8px;
+  }
+
+  .filterButtonsContainer {
+    gap: 2px;
+    justify-content: center;
+    margin-top: 1rem;
+    align-items: center;
+    text-align: center;
+    
+  }
+
+  .filterButtonsContainer button {
+    font-size: 12px;
+    height: auto;
+    padding: 4px 10px;
+  }
+
+  .helpPopup {
+    width: 80%;
+    padding: 1.5rem 1rem;
+  }
+
+  .helpPopup h3 {
+    font-size: 1rem;
+  }
+
+  .helpPopup .closeBtn {
+    font-size: 1rem;
+    top: 8px;
+    right: 10px;
+  }
+
+  .bookNowBtn {
+    font-size: 13px;
+    padding: 5px 10px;
+  }
+
+  .helpIcon {
+    margin-top: 0.5rem;
+    font-size: 14px;
+  }
+
+}

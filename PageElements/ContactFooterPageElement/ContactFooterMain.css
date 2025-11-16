@@ -1,0 +1,280 @@
+.NewsMainContainer {
+    width: 100%;
+    padding: 60px 20px;
+}
+
+.ourPackageUpperSection {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.ourpackageTitle {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #333;
+    margin: 0;
+}
+
+.ContactGridContainer {
+    max-width: 1200px;
+    margin: 0 auto;
+    border-radius: 12px;
+    box-shadow: 0 2px 20px rgba(16, 119, 85, 0.6);
+    overflow: hidden;
+    background-color: #f5f7f7;
+}
+
+.headcontainer {
+    text-align: center;
+    /* padding: 40px 20px 30px; */
+    /* border: 2px solid green; */
+    margin-top: 30px;
+}
+
+.heartIcon {
+    font-size: 1rem;
+    /* font-weight: 600; */
+    color: #0fb7a4;
+    /* display: inline-block; */
+}
+
+.contactSubtitle {
+    font-size: 1rem;
+    color: #0fb7a4;
+    margin-top: 6px;
+    display: inline-block;
+}
+
+.formcontainer {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+   
+    margin: 20px;
+    /* border: 2px solid blue; */
+}
+
+.formsection {
+    padding: 5px;
+    /* border: 1px solid aqua; */
+}
+
+.contactForm {
+    display: flex;
+    flex-direction: column;
+    /* gap: 5px; */
+}
+
+.formGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.formGroup label {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: #333;
+}
+
+.required {
+    color: #dc3545;
+    margin-left: 2px;
+}
+
+.formGroup input,
+.formGroup textarea {
+    width: 100%;
+    padding: 12px 16px;
+    /* border: 1px solid #dee2e6; */
+    border-radius: 6px;
+    font-size: 0.95rem;
+    transition: all 0.3s ease;
+    font-family: inherit;
+    background: transparent !important; /* ✅ removed background */
+}
+
+.formGroup input:focus,
+.formGroup textarea:focus {
+    outline: none;
+    border-color: #0fb7a4;
+    box-shadow: 0 0 0 3px rgba(124, 179, 66, 0.1);
+    background: transparent !important; /* ✅ keep transparent on focus */
+}
+
+.formGroup input::placeholder,
+.formGroup textarea::placeholder {
+    color: #adb5bd;
+}
+
+.formGroup textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.error-input {
+    border-color: #dc3545 !important;
+}
+
+.error-message {
+    color: #dc3545;
+    font-size: 0.85rem;
+    margin-top: -4px;
+}
+
+.submitButton {
+    width: 100%;
+    padding: 14px 24px;
+    background-color: #32d4b9;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 10px;
+}
+
+.submitButton:hover:not(:disabled) {
+    background-color: #35ccb8;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(124, 179, 66, 0.3);
+}
+
+.submitButton:disabled {
+    background-color: #adb5bd;
+    cursor: not-allowed;
+}
+
+.textsection {
+    padding: 40px;
+    /* border: 1px solid rgb(156, 28, 135); */
+    /* margin: 2px; */
+}
+
+.contactRightSection {
+    height: 82%;
+    display: flex;
+    align-items: center;
+    /* border: 1px solid rgb(37, 131, 107); */
+    background-color: lightgray;
+    border-radius: 6px;
+}
+
+.contactInfoCard {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+}
+
+.contactInfoItem {
+    display: flex;
+    gap: 5px;
+    align-items: flex-start;
+}
+
+.iconWrapper {
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    /* background-color: #097e78; */
+}
+
+.iconWrapper.location,
+.iconWrapper.email,
+.iconWrapper.phone {
+    color: #0d8286;
+   
+}
+
+.contactInfoItem p {
+    margin: 0;
+    color: #495057;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.contactInfoItem div p {
+    margin: 4px 0;
+}
+
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+
+
+@keyframes slideUp {
+    from {
+        transform: translateY(20px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+/* Responsive Design */
+@media (max-width: 968px) {
+    .formcontainer {
+        grid-template-columns: 1fr;
+    }
+
+    .formsection {
+        border-right: none;
+        border-bottom: 1px solid #e9ecef;
+    }
+}
+
+@media (max-width: 768px) {
+    .ourpackageTitle {
+        font-size: 2rem;
+    }
+
+    .formsection,
+    .textsection {
+        padding: 30px 20px;
+    }
+
+    .heartIcon {
+        font-size: 1rem;
+    }
+
+    .contactSubtitle {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .NewsMainContainer {
+        padding: 40px 15px;
+    }
+
+    .ourpackageTitle {
+        font-size: 1.75rem;
+    }
+
+    .ContactGridContainer {
+        border-radius: 8px;
+    }
+}
+
+
+
+/* new code for top right pop  */
+
+ .contact-footer-page .ourpackageTitle::after {
+ 
+    background-color: white ;
+}

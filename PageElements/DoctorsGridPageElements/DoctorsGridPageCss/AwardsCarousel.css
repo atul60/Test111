@@ -1,0 +1,116 @@
+.awardsCarouselWrapper {
+  margin-top: 1.5rem;
+}
+
+.carouselContainer {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.carouselNav {
+  background-color: #e5f5f3;
+  border: none;
+  padding: 0.6rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+  z-index: 1;
+}
+
+.carouselNav.left {
+  position: absolute;
+  right: 0;
+  transform: translate(-30px, -120px);
+}
+
+.carouselNav.right {
+  position: absolute;
+  right: 0;
+  transform: translate(7px, -120px);
+}
+
+.awardsTrack {
+  display: flex;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  /* padding: 1rem 2rem; */
+  gap: 1rem;
+  scrollbar-width: none;
+}
+
+.awardsTrack::-webkit-scrollbar {
+  display: none;
+}
+
+
+
+.awardCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+.icon {
+  width: 10px;
+  height: 10px;
+  background-color: #40b69b;
+  border-radius: 2px;
+  margin-bottom: 1rem;
+}
+
+.awardTitle {
+  margin: 0;
+}
+
+.awardDescription {
+  font-size: 0.9rem;
+  color: #444;
+  margin: 0.5rem 0rem;
+}
+
+/* 
+.awardsCarouselWrapper {
+  margin: 2rem 0;
+} */
+
+.carouselContainer {
+  display: flex;
+  align-items: center;
+  position: relative;
+}
+
+.carouselNav {
+  background: #e6e6e6;
+  border: none;
+  padding: 0.75rem;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 1.2rem;
+  margin: 0 1rem;
+  transition: background 0.3s ease;
+}
+
+.carouselNav:hover {
+  background: #ccc;
+}
+
+.awardsTrack.paginated {
+  display: flex;
+  gap: 1rem;
+  overflow: hidden;
+  width: 100%;
+}
+
+.awardCard {
+  flex: 0 0 219px;
+  border: 1px solid #dcdcdc;
+  border-radius: 12px;
+  padding: 1rem;
+  background: #fff;
+  transition: transform 0.2s ease;
+  color: black;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.awardCard:hover {
+  transform: translateY(-5px);
+}

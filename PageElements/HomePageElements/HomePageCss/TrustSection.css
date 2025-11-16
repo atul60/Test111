@@ -1,0 +1,157 @@
+.trustPara{
+  color: white !important;
+}
+.trust-title{
+  color: white !important;
+}
+
+.trustUpperSection {
+  display: flex;
+  justify-content: space-around;
+  flex-direction: column;
+  align-items: center;
+  background-image: url("../../../Assets/trustBg.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  /* height: 20rem; */
+  padding: 2rem 6rem;
+}
+.innerLowerSection {
+  display: flex;
+  background-color: white;
+  width: 90%;
+  justify-content: space-around;
+  align-items: center;
+  border-radius: 20px;
+  transform: translateY(80px);
+  z-index: 66;
+  box-shadow: 0 1px 10px #0da8a5;
+  padding: 1rem;
+}
+
+.innerLowerTextSection {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin: 0.5rem;
+}
+
+.innerLowerTextSection h3 {
+  font-size: 4rem;
+  margin: 0;
+  font-weight: normal;
+  color: #003588;
+  line-height: 1;
+}
+
+.innerLowerTextSection p {
+  font-weight: bolder;
+  line-height: 2;
+  margin: 0;
+}
+
+.trustLowerSection {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 5rem;
+  gap: 2rem;
+}
+
+.trustLowerSection h3 {
+  font-size: 1.5rem;
+}
+
+.affiliatedWith img {
+  width: 10rem;
+  height: 10rem;
+  object-fit: contain;
+}
+
+
+
+@media (max-width: 1200px) {
+  .trustUpperSection {
+    padding: 2rem;
+    height: 13rem;
+  }
+  .innerLowerSection{
+    transform: translateY(50px);
+  }
+
+  .innerLowerTextSection h3 {
+    font-size: 3rem; /* from 4rem */
+  }
+
+  .innerLowerTextSection p {
+    font-size: 14px; /* assume default was 17px */
+  }
+
+  .trustLowerSection h3 {
+    font-size: 1.3rem; /* from 1.5rem */
+  }
+
+  .trustPara,
+  .trust-title {
+    font-size: 15px; /* consistent size for titles */
+  }
+}
+
+
+
+
+@media (max-width: 768px) {
+  .trustPara{
+    font-size: 15px;
+  }
+  .trustUpperSection {
+    padding: 2rem 1rem;
+    text-align: center;
+    height: 24rem;
+  }
+
+  .innerLowerSection {
+    flex-direction: column;
+    width: 80%;
+    transform: translateY(25px);
+    padding: 1.5rem;
+    gap: 8px;
+  }
+
+  .innerLowerTextSection h3 {
+    font-size: 1.5rem;
+  }
+
+  .innerLowerTextSection p {
+    font-size: 0.8rem;
+    line-height: 1.5;
+    text-align: center;
+  }
+
+  .trustLowerSection {
+    /* flex-direction: column; */
+    margin-top: 5rem;
+    margin-bottom: 2rem;
+    gap: 1rem;
+  }
+
+  .trustLowerSection h3 {
+    font-size: 1rem;
+    text-align: center;
+    margin-bottom: 5px;
+    margin: 0;
+  }
+
+  .affiliatedWith img {
+    width: 3.5rem;
+    height: 3.5rem;
+  }
+  .trust-title {
+    margin-top: 24px !important;
+  }
+  .lineHeight{
+    line-height: 1.3 !important;
+  }
+}

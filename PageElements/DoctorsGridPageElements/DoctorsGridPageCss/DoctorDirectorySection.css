@@ -1,0 +1,289 @@
+/* Container & Heading */
+.directory {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.heading {
+  font-size: 28px;
+  font-weight: 700;
+  color: #2c3e50;
+  margin-bottom: 5px;
+}
+
+.text {
+  font-size: 14px;
+  color: #777;
+}
+
+/* Main container */
+.main-container {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+   /* border: 2px solid rgb(98, 98, 212); */
+
+}
+
+.second-main-container {
+  width: 100%;
+  max-width: 1200px;
+  /* border: 2px solid rgb(98, 98, 212); */
+   background-color: #B8E6E0;
+  
+
+}
+
+.inner-border {
+  border: 1px solid black;   
+  /* border-radius: 6px; */
+  padding: 12px;                /* space inside */
+  background: #ffffff;          /* white inside */
+   background-color: #B8E6E0;
+   margin-bottom: 50px;
+}
+
+.outer-border {
+  border: 1px solid #0FB7A4;   
+  border-radius: 10px;
+  padding: 12px;                /* space inside */
+  background: #ffffff;          /* white inside */
+  background-color: #B8E6E0;
+}
+
+
+
+/* Input and Select fields */
+.input_field {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 15px;
+  /* margin-bottom: 25px; */
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.input_field input,
+.input_field select {
+  padding: 8px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.input_field input:focus,
+.input_field select:focus {
+  border-color: #3498db;
+}
+
+/* Reset button */
+.reset-btn {
+  background: #e74c3c;
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 0.3s;
+}
+
+.reset-btn:hover {
+  background: #c0392b;
+}
+
+.reset-btn:active {
+  background: #a93226;   /* darker red when clicked */
+  
+}
+
+.reset-btn:focus {
+  outline: none;          /* no blue border when clicked */
+}
+
+/* Specialization Block */
+
+/* .specialization-block {
+  margin-bottom: 40px;
+} */
+
+.specialization-title {
+  display: inline-block;
+  font-size: 20px;
+  font-weight: 600;
+  min-width: 150px;        /* adjust as per need */
+  min-height: 31px;        /* adjust as per need */
+  padding: 8px 16px;       /* top-bottom 8px, left-right 16px */
+  margin: 20px 0 1px;
+  color: whitesmoke;
+  background-color: #0FB7A4;
+  border-radius: 1px;
+}
+
+
+
+
+/* Doctor Table */
+.doctor-table {
+  width: 100%;
+  border-collapse: collapse;
+  /* margin-bottom: 20px; */
+  font-size: 14px;
+  table-layout: fixed; /* ✅ Ensures fixed column width  for */ 
+}
+
+.doctor-table th
+{
+  border: 1px solid #ddd;
+  padding: 10px;
+  /* text-align: center; */
+   word-wrap: break-word; /* ✅ Wrap text inside fixed cell */
+}
+
+.doctor-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  /* text-align: center; */
+   word-wrap: break-word; /* ✅ Wrap text inside fixed cell */
+}
+
+.doctor-table th {
+  background: #0FB7A4;
+  color: white;
+  font-weight: 600;
+}
+
+.doctor-table tr:nth-child(even) {
+  background: #f9f9f9;
+}
+
+.doctor-table tr:hover {
+  background: #f1f7ff;
+}
+
+.days-row th {
+  background: #0FB7A4;
+  color: white;
+}
+
+.doctor-table td.day-body {
+  text-align: center !important;     /* ✅ center align text */
+  vertical-align: middle; /* ✅ vertically center too */
+}
+
+.doctor-table tbody td {
+  font-size: 12px;
+  padding: 6px;
+}
+.ellipsis {
+  max-width: 120px;        /* control width */
+  white-space: nowrap;     /* keep on one line */
+  overflow: hidden;        
+  text-overflow: ellipsis; /* show ... */
+  font-size: 5px;
+  padding: 6px;
+}
+
+
+
+
+
+
+
+/* heading animation  */
+
+.text {
+  font-weight: bold;
+  font-size: 20px;
+  background: linear-gradient(
+    to right,
+    rgb(118, 148, 231),
+    red,
+    green,
+    rgb(118, 148, 231)
+  );
+  background-size: 300% auto;   /* gradient bigger than text */
+  background-clip: text;
+  -webkit-background-clip: text;    /* for Chrome/Safari */
+  -webkit-text-fill-color: transparent; /* hide normal text color */
+  animation: colorFlow 5s linear infinite;
+}
+
+@keyframes colorFlow {
+  0% {
+    background-position: 300% center;
+  }
+  50% {
+    background-position: 150% center;  /* Midway point: background moves halfway */
+  }
+  100% {
+    background-position: 0% center;
+  }
+}
+
+
+.doctor-table thead tr:first-child th:nth-child(1),
+.doctor-table thead tr:first-child th:nth-child(2),
+.doctor-table thead tr:first-child th:nth-child(3) {
+  background-color: #c2bfbf;
+  color: black;
+}
+
+/* multi select style  */
+
+
+.selected-filters {
+  margin-top: 10px;
+}
+
+.filter-group {
+  margin-bottom: 8px;
+}
+
+.filter-chip {
+  display: inline-flex;
+  align-items: center;
+  background: #e6f3ff;
+  color: #0073e6;
+  border: 1px solid #0073e6;
+  border-radius: 16px;
+  padding: 4px 8px;
+  margin: 4px;
+  font-size: 14px;
+}
+
+.filter-chip button {
+  background: transparent;
+  border: none;
+  color: #0073e6;
+  margin-left: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  line-height: 1;
+}
+/* fix style of data under day box  */
+.day-cell {
+  text-align: center;      /* horizontally center */
+  vertical-align: middle;  /* vertically center */
+}
+
+/* to fix the length and width of select field  */
+
+/* .custom-multi-select {
+  width: 100% !important;
+  min-height: 40px !important; 
+}
+
+.custom-multi-select {
+  width: 220px !important;   
+  min-width: 220px !important;
+  max-width: 220px !important;
+
+  font-size: 14px;
+} */
+
+
+

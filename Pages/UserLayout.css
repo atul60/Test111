@@ -1,0 +1,23 @@
+.layout-container {
+  display: flex;
+}
+
+.layout-content {
+  flex: 1;
+  padding: 1rem;
+  margin-left: 272px;
+  transition: margin-left 0.3s ease;
+  background-color: #F7F7F7;
+}
+
+.layout-content.collapsed {
+  margin-left: 81px;
+  background-color: #F7F7F7;
+}
+
+@media (max-width: 991.78px) {
+  .layout-content {
+    margin-left: 0 !important;
+    padding: 0 !important;
+  }
+}

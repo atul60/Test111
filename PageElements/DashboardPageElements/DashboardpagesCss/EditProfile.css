@@ -1,0 +1,195 @@
+.dash-submit-btn {
+  border-radius: 10rem !important;
+}
+
+.edit-profile-form-wrapper {
+  margin: 2rem auto;
+  padding: 1rem;
+}
+
+.edit-profile-form-wrapper {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  /* background: linear-gradient(to bottom, #21c1b3 50%, #ffffff 50%) !important; */
+}
+
+.profile-wrapper {
+  margin: 2rem auto;
+  background: #fff;
+  /* padding: 2rem 10rem; */
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+.change-pass-wrapper{
+  padding: 2rem;
+}
+
+.form-profile-wrapper{
+   margin: 2rem 12rem;
+}
+.phonenumberfield {
+  display: flex;
+  flex-direction: column;
+  /* align-items: center; */
+  gap: 0.5rem;
+}
+.phonenumberfield input {
+  background: none;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 260px;
+}
+.phonenumberfield-mobile {
+  display: none !important;
+}
+.upper-text-design {
+  background: #21c1b3;
+  padding: 1rem;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+.edit-profile-form {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 2rem;
+}
+
+.form-row {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+}
+.fx-grid {
+  display: grid !important;
+}
+
+.form-group {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+.form-group input {
+  padding: 0.6rem 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  outline: none;
+  font-size: 0.95rem;
+  transition: border 0.2s ease;
+  background: none;
+}
+
+.form-group input:focus {
+  border-color: #0fb7a4;
+}
+
+.gender-options {
+  display: flex;
+  gap: 1rem;
+  margin-top: 0.3rem;
+}
+
+.consent-checkbox {
+  margin-top: 1rem;
+  font-size: 0.95rem;
+  display: flex;
+}
+
+.consent-checkbox input[type="checkbox"] {
+  accent-color: #0fb7a4;
+  width: 18px;
+  height: 18px;
+  margin-right: 8px;
+}
+.consent-checkbox label {
+  display: flex;
+  align-items: center;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.btn {
+  padding: 0.6rem 1.2rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.btn.secondary:hover {
+  background: #ddd;
+}
+
+@media (max-width: 991.78px) {
+  .form-row h3{
+    display: none;
+  }
+  .phonenumberfield {
+    display: none;
+  }
+  .phonenumberfield-mobile {
+    display: grid !important;
+  }
+  .edit-profile-form-wrapper {
+    padding: 1.5rem;
+    margin: 1rem;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    /* max-width: 43rem; */
+  }
+
+  .form-group label {
+    font-size: 0.9rem;
+  }
+
+  .form-group input {
+    font-size: 0.9rem;
+    padding: 0.55rem 0.7rem;
+  }
+
+  .form-actions {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .profile-wrapper {
+    margin: -6rem auto;
+  }
+  .edit-profile-form-wrapper {
+    padding: 1.2rem;
+    border-radius: 8px;
+  }
+  .form-group label {
+    font-size: 0.85rem !important;
+  }
+  .consent-checkbox label {
+    font-size: 0.8rem !important;
+  }
+  .consent-checkbox input[type="checkbox"] {
+    width: 14px;
+    height: 14px;
+  }
+  .btn {
+    padding: 0.55rem 1rem;
+    font-size: 0.9rem;
+  }
+  .gender-options {
+    gap: 0.7rem;
+  }
+}

@@ -1,0 +1,18 @@
+.faqFirstContainer {
+  background-image: url("../../../Assets/faq.jpg") !important;
+  width: 100%;
+  margin: auto;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  /* border-radius: 50px; */
+  height: 25em;
+  position: relative;
+  margin-top: -9rem;
+}
+
+@media (max-width: 1200px) {
+  .faqFirstContainer {
+    margin-top: -10rem;
+  }
+}

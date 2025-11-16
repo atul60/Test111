@@ -1,0 +1,176 @@
+.linksDieases a {
+  color: #003588;
+}
+
+.TestsContainer {
+  padding: 2rem 4ren;
+}
+
+.abc {
+  margin-top: 0 !important;
+}
+.temp-title {
+  max-width: 48rem !important;
+  text-align: center !important;
+}
+
+.diseaseSectionExplore {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 1rem;
+  justify-items: center;
+  padding: 2rem 4rem;
+}
+
+.cardDiseaseSection {
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  /* width: 10rem; */
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+
+.cardDiseaseSection img {
+  width: 10rem;
+  height: 10rem;
+  object-fit: cover;
+  border-radius: 50%;
+  transition: transform 0.2s ease;
+}
+
+.cardDiseaseSection img:hover {
+  transform: scale(1.02);
+}
+
+.cardDiseaseSection h2 {
+  font-size: 1.8rem;
+}
+
+.cardDiseaseSection p {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 0;
+}
+
+.cardDiseaseSection a {
+  text-decoration: none;
+  font-size: 0.8rem;
+}
+
+.paraText.abcMobile {
+  display: none !important;
+}
+
+@media (max-width: 1200px) {
+  .TestsContainer {
+    padding: 2rem 2rem;
+  }
+
+  .temp-title {
+    font-size: 40px !important;
+    max-width: 100% !important;
+  }
+
+  .cardDiseaseSection h2 {
+    font-size: 1.3rem;
+  }
+
+  .cardDiseaseSection a {
+    font-size: 0.75rem;
+  }
+
+  .diseaseSectionExplore {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    padding: 2rem;
+  }
+
+  .cardDiseaseSection img {
+    width: 8rem;
+    height: 8rem;
+  }
+}
+
+@media (max-width: 1024px) {
+  .diseaseSectionExplore {
+    grid-template-columns: repeat(6, 1fr);
+    padding: 2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .abc {
+    margin-top: 0 !important;
+    line-height: 1.2;
+    display: none;
+  }
+  .TestsContainer {
+    padding: 2rem 1rem;
+  }
+
+  .pk-tag {
+    width: 2rem;
+  }
+
+  .temp-title {
+    font-size: 24px !important;
+    /* padding: 0 1rem; */
+  }
+
+  .diseaseSectionExplore {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    padding: 1rem;
+  }
+
+  .cardDiseaseSection {
+    width: 8rem;
+  }
+
+  .cardDiseaseSection h2 {
+    font-size: 1.2rem;
+  }
+
+  .cardDiseaseSection p {
+    font-size: 0.8rem;
+  }
+
+  .cardDiseaseSection a {
+    font-size: 0.7rem;
+  }
+  .paraText.abcMobile {
+    display: block !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .paraText.abcMobile {
+    display: block !important;
+    text-align: justify;
+  }
+  .paraText .abc {
+    display: none !important;
+    text-align: justify !important;
+  }
+  .diseaseSectionExplore {
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    padding: 1rem;
+  }
+
+  .cardDiseaseSection {
+    /* width: 100%; */
+  }
+
+  .cardDiseaseSection h2 {
+    font-size: 1rem;
+  }
+
+  .cardDiseaseSection p,
+  .cardDiseaseSection a {
+    font-size: 0.7rem;
+  }
+}

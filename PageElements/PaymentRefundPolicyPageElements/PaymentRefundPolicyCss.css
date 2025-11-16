@@ -1,0 +1,107 @@
+
+
+.PaymentRefundPolicyMainContainer {
+  margin-top: 2rem;
+  padding: 2rem 8rem;
+  font-family: "Segoe UI", sans-serif;
+  background-color: #fff;
+}
+  .PaymentRefundPolicyMainContainer {
+    padding: 2rem 5rem;
+    margin-top: 0;
+  }
+
+   .PaymentRefundPolicyMainContainer {
+    padding: 2rem 1rem;
+  }
+
+  .PaymentRefundPolicyContentWrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.PaymentRefundPolicyCard {
+    /* display: flex; */
+    /* gap: 10px; */
+    /* align-items: flex-start; */
+    
+    background-color:#f5f7f7 ;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 4px 12px rgba(28, 122, 118, 0.6);
+    max-width: 1400px;
+}
+
+/* Responsive Design */
+@media (max-width: 968px) {
+    .PaymentRefundPolicyCard {
+        background-color:#f5f5f5 ;
+        flex-direction: column;
+
+    }
+}
+
+@media (max-width: 768px) {
+    .PaymentRefundPolicyCard {
+        background-color:#f5f5f5 ;
+        padding: 20px;
+        gap: 25px;
+    }
+}
+
+
+/* for body  */
+
+/* .refund-policy-wrapper {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    padding: 20px;
+    min-height: 100vh;
+} */
+
+.refund-policy-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 40px 50px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.refund-policy-title {
+    text-align: center;
+    color: #333;
+    font-size: 28px;
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+.refund-policy-intro {
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    font-size: 14px;
+    text-align: justify;
+}
+
+.refund-policy-heading {
+    color: #333;
+    font-size: 16px;
+    margin-top: 25px;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.refund-policy-text {
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    font-size: 14px;
+    text-align: justify;
+}
+
+/* heading underlined  */
+ .payment-refund-policy .ourpackageTitle::after {
+ 
+    background-color: white ;
+}

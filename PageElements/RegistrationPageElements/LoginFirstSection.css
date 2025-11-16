@@ -1,0 +1,204 @@
+.registration-form-section{
+  display: flex;
+  flex-direction: column;
+}
+.login-tabs {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+
+.login-tab-btn {
+  padding: 0.5rem 1rem;
+  background: transparent;
+  border: 1px solid #0fb7a4;
+  color: #0fb7a4;
+  font-weight: 600;
+  margin: 0 0.5rem;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background 0.3s, color 0.3s;
+}
+
+.login-tab-btn.active {
+  background: #0fb7a4;
+  color: white;
+}
+
+.form-section h2 {
+  margin-bottom: 1rem;
+}
+
+
+.login-container {
+  display: flex;
+  padding: 2rem 6rem 0rem 6rem;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.login-illustration {
+  width: 600px;
+}
+
+.login-illustration img {
+  width: 100%;
+}
+
+.login-form-box {
+  flex: 1;
+  max-width: 480px;
+  padding: 2rem;
+  border: 1px solid #5b5b5b;
+  border-radius: 12px;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  height: 24rem;
+}
+
+.login-form-box h2 {
+  margin-bottom: 1.5rem;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.login-input {
+  width: 100%;
+  box-sizing: border-box; /* ensure padding doesn't break layout */
+  padding: 12px 16px;
+  margin-bottom: 1rem;
+  border: none;
+  background-color: #e5f0f7;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+.login-btn {
+  width: 100%;
+}
+
+.login-footer {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.login-footer .login-link {
+  color: #0fb7a4;
+  text-decoration: underline;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.login-container .login-form-box .login-btn.rbdButton {
+  margin-top: 0 !important;
+}
+.password-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+ 
+.password-wrapper .login-input {
+  padding-right: 44px; /* room for the icon */
+}
+
+.password-toggle-icon {
+  position: absolute;
+  right: 4%;
+  top: 22%;
+  
+  cursor: pointer;
+  color: #888;
+  font-size: 1.1rem;
+  
+}
+
+.password-toggle-icon:hover {
+  color: #20b2aa;
+}
+
+input.custom-input {
+    min-height: 32px;
+    font-size: .98rem;
+    padding: 8px 10px;
+    width: auto;
+}
+.input-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+@media screen and (max-width: 1200px) {
+  .login-container{
+    gap: 1rem;
+  }
+  .login-illustration {
+    width: 50%;
+  }
+}
+
+@media screen and (max-width: 1300px){
+  .login-illustration {
+    width: 50%;
+  }
+  .login-container{
+    gap: 1rem;
+  }
+}
+
+@media screen and (min-width: 1900px){
+  .login-form-box{
+    max-width: 40%;
+  }
+  .login-form-box{
+    width: 45%;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .login-illustration{
+    display: none;
+  }
+  .login-container {
+    padding: 1rem;
+  }
+
+  .login-form-box {
+    padding: 1.5rem;
+    height: auto;
+  }
+
+  .login-illustration {
+    width: 100%;
+    max-width: 300px;
+    margin-bottom: 1rem;
+  }
+
+  .login-tab-btn {
+    font-size: 0.9rem;
+    padding: 0.4rem 0.8rem;
+  }
+  .password-wrapper {
+    position: static; 
+    display: flex;
+    align-items: center;
+    background: #e5f0f7;
+    border-radius: 4px;
+    padding-right: 10px;
+
+    height: 45px;            /* match normal input height */
+    margin-bottom: 1rem;     /* restores spacing below field */
+  }
+
+  .password-wrapper .login-input {
+    padding-left: 12px;      /* match standard input padding */
+    padding-right: 0;
+    background: transparent;
+    height: 100%;
+    font-size: 1rem;
+  }
+
+  
+}

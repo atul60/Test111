@@ -1,0 +1,101 @@
+.pulmonologybgSection {
+  background-image: url("../../Assets/pnlBg.jpg") !important;
+}
+
+.gastroenterologyBgSection {
+  background-image: url("../../Assets/gasentretology.jpg") !important;
+}
+
+.physiotherapyBGSection {
+  background-image: url("../../Assets/physiotheraphy.jpg") !important;
+}
+
+.OphthalmologyBGSection {
+  background-image: url("../../Assets/Ophthalmology.jpg") !important;
+}
+
+.homecareBGSection {
+  background-image: url("../../Assets/HomecareBackground.png.jpg") !important;
+}
+
+.dermatologyBGSection {
+  background-image: url("../../Assets/dermatology.jpg") !important;
+}
+
+.dialysisBgSection {
+  background-image: url("../../Assets/dialysis1707.webp") !important;
+}
+
+.dentalBGSection {
+  background-image: url("../../Assets/Dental.jpg") !important;
+}
+
+.neurologyBGSection {
+  background-image: url("../../Assets/neurology.jpg") !important;
+}
+
+.radiologyBGSection {
+  background-image: url("../../Assets/Rdiology.jpg") !important;
+}
+
+.faqFirstContainer {
+  background-image: url("../../Assets/faqBanner0.jpg") !important;
+}
+
+.collectionUpperSection {
+  background-image: url("../../Assets/HomeCollection.jpg") !important;
+}
+.corporateWellness {
+  background-image: url("../../Assets/corWellBanner.jpg") !important;
+}
+
+.contactBgSections {
+  background-image: url("../../Assets/contactBGMa.jpg") !important;
+}
+
+.aboutBGSection {
+  background-image: url("../../Assets/aboutBg.jpg") !important;
+}
+
+.ourPackageFirstSection {
+  background-image: url("../../Assets/healthPackageNewCompressed.webp") !important;
+}
+
+.doctorImageSection {
+  background-image: url("../../Assets/opdbanner.jpg") !important;
+}
+
+.pathologyBGSection {
+  background-image: url("../../Assets/PathologyBG.jpg") !important;
+}
+
+.urologyBGSection {
+  background-image: url("../../Assets/UrologyBG.jpg") !important;
+}
+
+.cardiologyBGSection {
+  background-image: url("../../Assets/cardiologyBG.jpg") !important;
+}
+
+.registrationSection {
+  background-image: url("../../Assets/registration.jpg") !important;
+}
+
+
+.PortableBGSection{
+  background-image: url("../../Assets/portableEqp.webp") !important;
+}
+
+.testPackageFirstSection{
+  background-image: url("../../Assets/testPageBanner0.jpg") !important;
+  /* background-position: top !important; */
+}
+.cartBanner{
+  background-image: url("../../Assets/addCartImg.jpg") !important;
+}
+.CheckOutBanner{
+  background-image: url("../../Assets/checkoutBanner0.jpg") !important;
+}
+.xray-page{
+  background-image: url("../../Assets/checkoutBanner0.jpg") !important;
+}

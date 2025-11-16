@@ -1,0 +1,84 @@
+.CorporateContentWrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    /* border: 2px solid gray; */
+
+}
+
+.CorporateCard {
+    align-items: flex-start;
+    background: #f5f7f7;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0px 0px 10px rgba(87, 206, 186, 0.6);
+    max-width: 1400px;
+    /* border: 2px solid rgb(107, 15, 15); */
+    margin: 10px;
+
+}
+
+.CorporateCard .head {
+    text-align: center;
+}
+
+.heading {
+    background-color: rgb(206, 221, 221);
+    display: flex;
+    justify-content: center;
+    /* centers horizontally */
+    align-items: center;
+    /* centers vertically */
+    height: 50px;
+    /* optional: gives space for vertical centering */
+    text-align: center;
+    border-radius: 6px;
+}
+
+.mobileNo{
+    width: 500px;
+}
+.isCovid19Test{
+    border: 2px solid rgb(194, 47, 71);
+}
+
+.custom-form-container{
+    min-width: 500px;
+    max-width: 900px;
+    margin: auto;
+}
+.next-button{
+    background-color: #3f7a72;
+        border-radius: 6px;
+        margin-top: 4px;
+}
+/*  */
+.flex.justify-end.mt-8 {
+  position: relative;
+  margin-top: 2rem;
+  min-height: 50px;
+}
+
+.next-button {
+  position: absolute;
+  right: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.5rem;
+  background-color: #0b8d7c;
+  color: white;
+  border-radius: 0.5rem;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.searchNameField{
+    margin-top: 15px;
+}
+.confirm-Button{
+  
+    color: #2e7d76;
+}
+.search-and-list{
+    margin-top: 19px;}

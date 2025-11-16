@@ -1,0 +1,245 @@
+.cp-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 24000;
+  padding: 18px;
+}
+
+.cp-modal {
+  width: 100%;
+  max-width: 600px;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.25);
+  position: relative;
+  overflow: hidden;
+}
+
+.cp-header {
+  background: #0fb7a4;
+  padding: 12px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cp-header h3 {
+  margin: 0;
+  color: #fff;
+  font-size: 20px;
+}
+
+.cp-close {
+  background: transparent;
+  border: none;
+  color: #2b2b2b;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.cp-body {
+  padding: 18px 20px 24px 20px;
+}
+
+/* .cp-row{ display:flex; align-items:center; flex-direction: row; margin-bottom:14px; gap: 16px; } */
+.cp-grid {
+  display: grid;
+  grid-template-columns: 2.5fr 3fr;
+  gap: 10px;
+  margin: 10px 0px 1rem;
+  justify-content: center;
+  align-items: center;
+}
+.cp-label {
+  color: #666;
+}
+.cp-balance {
+  color: #333;
+  font-weight: 500;
+}
+
+.form-row {
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+.form-row .cp-label {
+  flex: 0 0 40%;
+  max-width: 40%;
+}
+input[type="number"] {
+  -moz-appearance: textfield;
+}
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+.form-row .cp-input-wrap {
+  flex: 1;
+  min-width: 0;
+}
+
+.cp-input {
+  width: 60%;
+  padding: 10px 12px;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+}
+.cp-input.invalid {
+  border-color: #e75;
+}
+
+.cp-error {
+  color: #d33;
+  margin-top: -6px;   /* pull closer to input */
+  margin-bottom: 10px;
+  font-size: 14px;
+}
+
+
+.cp-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin-top: 12px;
+  width: 100%;
+  max-width: 420px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+.cp-notes {
+  /* display: flex;
+  justify-content: space-between;
+  color: #c33;
+  margin-top: 12px;
+  font-size: 13px;
+  gap: 12px; */
+    display: flex;
+  gap: 2rem;
+  justify-content: center;
+  margin-top: 12px;
+  width: 100%;
+  max-width: 480px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.cp-notes .note {
+    color: #c33;
+    font-size: 12px;
+}
+.cp-actions .cp-btn {
+  flex: 1;
+  text-align: center;
+}
+.cp-btn {
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: none;
+  background: #cfe6c8;
+  color: #2f8b2f;
+  font-weight: 700;
+  cursor: pointer;
+  min-width: 120px;
+}
+.cp-btn.cp-green {
+  background: #cfe6c8;
+}
+
+
+.cp-cancel-wrap {
+  display: flex;
+  justify-content: center;
+  margin-top: 18px;
+}
+.cp-cancel {
+  background: #d33;
+  color: #fff;
+  padding: 10px 22px;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.qr-modal-box {
+  background: #fff;
+  width: 420px;
+  border-radius: 12px;
+  padding: 20px;
+  margin: auto;
+  animation: fadeIn 0.3s ease;
+}
+
+.qr-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #0fb7a4;
+  padding: 10px 15px;
+  border-radius: 8px 8px 0 0;
+  color: white;
+}
+
+.qr-body {
+  text-align: center;
+  padding: 20px;
+}
+
+.qr-details p {
+  text-align: left;
+  margin: 4px 0;
+  font-size: 14px;
+}
+
+.qr-img-box {
+  margin: 15px auto;
+}
+
+.qr-img {
+  width: 200px;
+  height: 200px;
+    object-fit: contain;
+    border: 1px solid #ddd;
+}
+
+.qr-note {
+  background: #f2f4f7;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 6px;
+}
+
+.qr-close-btn {
+  margin-top: 15px;
+  background: #d9534f;
+  color: white;
+  padding: 8px 15px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+
+@media (max-width: 640px) {
+  .cp-modal {
+    max-width: 95%;
+  }
+  /* Keep the amount/input form row horizontal on small screens to match design; stack other rows */
+  .cp-row:not(.form-row) {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  .form-row .cp-label {
+    max-width: 40%;
+  }
+}

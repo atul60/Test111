@@ -1,0 +1,77 @@
+.bestDoctSection {
+  margin: 2rem 6rem;
+}
+/* .expert-doctors-card-sections {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+  padding: 20px 0;
+  width: 90%;
+  margin: 0 auto;
+} */
+
+.doctors-card-carousel {
+  margin-top: 30px;
+  padding: 0 20px;
+}
+
+.expert-doctor-card-wrapper {
+  padding: 10px;
+}
+
+.expert-doctors-card {
+  width: 16rem;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  transition: transform 0.3s ease;
+  text-align: center;
+  padding-bottom: 15px;
+}
+
+.bestDoctSection .doctors-card-carousel .slick-list {
+  padding: 0 !important;
+}
+
+@media screen and (max-width: 1200px) {
+  .bestDoctSection {
+    margin: 2rem;
+  }
+  .expert-doctors-card {
+    width: 13rem;
+  }
+  .expert-doctors-card {
+    padding: 0;
+  }
+}
+
+@media screen and (min-width: 1650px) {
+  .expert-doctors-card {
+    width: 18rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .doctors-card-carousel {
+    padding: 0 10px;
+  }
+
+  .expert-doctor-card-wrapper {
+    padding: 0px;
+  }
+
+  .expert-doctors-card {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .bestDoctSection{
+    margin-top: -6rem;
+  }
+  .expert-doctors-card {
+    width: 100%;
+    font-size: 14px;
+  }
+}

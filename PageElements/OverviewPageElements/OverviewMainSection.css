@@ -1,0 +1,113 @@
+.OverviewMainContainer {
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.ourPackageUpperSection {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.ourpackageTitle {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #1a3a52;
+    position: relative;
+    display: inline-block;
+}
+
+.ourpackageTitle::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 3px;
+    background-color: #e63946;
+}
+
+.overviewContentWrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.overviewCard {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+    background: white;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
+    max-width: 1400px;
+}
+
+.overviewImageSection {
+    flex: 0 0 45%;
+    max-width: 500px;
+}
+
+.overviewImage {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.overviewTextSection {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.overviewContent {
+    font-size: 1rem;
+    line-height: 1.8;
+    color: #333;
+}
+
+.overviewContent p {
+    margin-bottom: 20px;
+    text-align: justify;
+}
+
+.overviewContent p:last-child {
+    margin-bottom: 0;
+}
+
+.messageContainer {
+    text-align: center;
+    padding: 40px;
+    font-size: 1.2rem;
+    color: #666;
+}
+
+/* Responsive Design */
+@media (max-width: 968px) {
+    .overviewCard {
+        flex-direction: column;
+    }
+    
+    .overviewImageSection {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 768px) {
+    .ourpackageTitle {
+        font-size: 2rem;
+    }
+    
+    .overviewCard {
+        padding: 20px;
+        gap: 25px;
+    }
+    
+    .overviewContent {
+        font-size: 0.95rem;
+    }
+}

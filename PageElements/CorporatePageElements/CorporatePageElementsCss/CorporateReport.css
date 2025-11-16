@@ -1,0 +1,277 @@
+.corp-page {
+  width: 100%;
+  font-family: Poppins, sans-serif;
+}
+
+/* Header Top Row */
+.corp-header {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 40px;
+  border: 1px solid #0fb7a4;
+  background: #e7f9f7;
+  align-items: center;
+  border-radius: 6px;
+}
+.balance-box {
+  font-size: 20px;
+  font-weight: 600;
+  color: #7b7878;
+}
+
+/* Title */
+.corp-title {
+  text-align: center;
+  margin-top: 20px;
+  color: #0d2953;
+  font-size: 40px;
+  font-weight: 700;
+}
+.heading-line {
+  width: 50px;
+  height: 5px;
+  background: #d40e41;
+  margin: 6px auto 20px;
+  border-radius: 6px;
+}
+
+/* Filter card */
+.corp-filter-card {
+  background: white;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 0 10px #00000020;
+  width: 95%;
+}
+
+.filter-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* Search box with icon inside */
+.search-box {
+  position: relative;
+  width: 200px;
+}
+.search-box input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px 44px 10px 12px; /* increased right padding to avoid overlap with icon */
+  border: 1px solid #b5b5b5;
+  border-radius: 5px;
+  background: #fff;
+}
+.search-box input:focus {
+  border-color: #0fb7a4;
+}
+.search-box .search-icon {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #0fb7a4;
+  z-index: 2; /* sit above the input */
+  width: 24px;
+  height: 24px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none; /* keep decorative; change to auto if you want it clickable */
+}
+
+/* Inputs */
+.filter-input, .date-input-row input {
+  background: #fff;
+  border: 1px solid #b5b5b5;
+  padding: 8px 12px;
+  border-radius: 5px;
+}
+.date-range-box label {
+  font-size: 13px;
+  margin-bottom: 5px;
+}
+.date-input-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* make datepicker input compact and add room for calendar icon */
+.date-input-row .custom-input {
+  height: 38px; 
+  padding: 0px 20px 0px 12px;
+  /* line-height: 1.2; */
+}
+
+.date-input-row { position: relative; }
+.date-input-row .calendar-icon {
+  position: absolute;
+  right: 70px; /* shifted slightly right of the date picker */
+  top: 50%;
+  transform: translateY(-50%);
+  color: #0fb7a4;
+  width: 20px;
+  /* height: 20px; */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.recharge-btn {
+  background: #0fb7a4;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Buttons */
+.search-btn,
+.download-selected-btn,
+.download-bulk-btn {
+  background: #0fb7a4;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  transition: 0.3s;
+}
+.search-btn:hover,
+.download-selected-btn:hover,
+.download-bulk-btn:hover {
+  background: #0d9f90;
+}
+
+/* Note Text */
+.note-text {
+  color: #0e7c71;
+  margin-top: 10px;
+}
+
+/* Status Legend */
+.status-row {
+  margin-top: 10px;
+  display: flex;
+  gap: 20px;
+}
+.status-dot {
+  width: 14px; height: 14px;
+  border-radius: 50%;
+  display: inline-block;
+}
+.green { background: #3be6b8; }
+.yellow { background: #ffcd7a; }
+
+/* TABLE */
+.corp-table-container { margin-top: 20px; overflow-x: auto; }
+.corp-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.corp-table thead tr {
+  background: #0fb7a4;
+  color: white;
+}
+.corp-table th, .corp-table td {
+  padding: 14px;
+  text-align: center;
+}
+.completed-row {
+  background: #d9fff6;
+}
+.pending-row {
+  background: #ffd6b3; /* light orange */
+}
+.error-row {
+  background: #ffe6e6; /* light red */
+}
+.status-pending {
+  color: #a85a00;
+  font-weight: 600;
+}
+.status-completed {
+  color: #007a6e;
+  font-weight: 600;
+}
+
+/* Download Row Button */
+.download-row-btn {
+  background: #0fb7a4;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: 0.3s;
+}
+.download-row-btn:hover {
+  background: #0d9f90;
+}
+
+/* RESPONSIVE */
+@media screen and (max-width: 1280px) {
+  .corp-filter-card { width: 98%; }
+}
+
+@media screen and (max-width: 992px) {
+  .filter-row { justify-content: center; }
+  .corp-title { font-size: 32px; }
+}
+
+@media screen and (max-width: 768px) {
+  .corp-header {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+    padding: 12px 20px;
+  }
+  .filter-row {
+    flex-direction: column;
+    width: 100%;
+  }
+  .filter-input,
+  .date-input-row .custom-input,
+  .search-btn,
+  .download-selected-btn,
+  .download-bulk-btn {
+    width: 100%;
+  }
+
+  /* increase search input right padding on small screens to avoid overlap */
+  .search-box input {
+    padding-right: 56px;
+  }
+  .date-input-row .calendar-icon { right: 64px; }
+}
+
+/* hide react-datepicker clear icon (fallback) */
+.react-datepicker__close-icon,
+.react-datepicker__close-button {
+  display: none !important;
+}
+
+@media screen and (max-width: 480px) {
+  .corp-title { font-size: 26px; }
+  .download-row-btn { width: 100%; justify-content: center; }
+  .corp-table th, .corp-table td { padding: 8px; }
+}
+
+@media screen and (max-width: 360px) {
+  .corp-title { font-size: 22px; }
+}

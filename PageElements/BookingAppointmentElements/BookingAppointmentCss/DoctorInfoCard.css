@@ -1,0 +1,118 @@
+.appointment-doctor-info-card {
+    background: #ffffff;
+    padding: 2rem;
+    margin-bottom: 1rem;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+    width: 68%;
+    margin: auto;
+}
+
+.appointment-doctor-profile {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+    background-color: #F4F6F8;
+}
+
+.appointment-doctor-image {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    /* border-radius: 50%; */
+    border: 2px solid #ccc;
+}
+
+.appointment-doctor-name {
+    margin: 0;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.appointment-doctor-specialty,
+.appointment-doctor-hospital {
+    margin: 0;
+    color: #666;
+}
+
+.appointment-doctor-details {
+    margin-top: 0.5rem;
+    font-size: 0.95rem;
+}
+.center-tabs {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  flex-wrap: wrap;
+}
+
+.center-tab {
+  padding: 0.5rem 1rem;
+  border: 1px solid #4ddbff;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+  color: #1e88e5;
+  background: white;
+  transition: all 0.2s ease;
+}
+
+.center-tab:hover {
+  background: #e3f2fd;
+}
+
+.center-tab.active {
+  background: #4ddbff;
+  color: white;
+  font-weight: 500;
+}
+
+.disabled {
+  background-color: rgb(250, 241, 241);
+  cursor: not-allowed;
+  color: white;
+  border: none;
+}
+
+/* Booking info row */
+.step1-booking-info {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  margin-top: 1rem;
+  flex-wrap: wrap;
+}
+
+.step1-info-block {
+  display: flex;
+  flex-direction: column;
+  min-width: 140px;
+}
+
+.step1-info-label {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.step1-info-value {
+  margin: 4px 0 0 0;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #222;
+}
+
+.step1-divider {
+  width: 1px;
+  height: 36px;
+  background: #e0e0e0;
+  align-self: center;
+  margin: 0 6px;
+}
+
+@media (max-width: 720px) {
+  .appointment-doctor-info-card { width: 100%; padding: 1rem; }
+  .step1-booking-info { gap: 8px; }
+  .step1-divider { display: none; }
+}
+

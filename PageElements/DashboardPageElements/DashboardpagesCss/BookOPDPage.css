@@ -1,0 +1,10 @@
+.dashboardFilterUpperText{
+    display: none;
+}
+
+
+@media (max-width: 480px){
+    .dashboard-grid{
+        padding: 1rem !important;
+    }
+}

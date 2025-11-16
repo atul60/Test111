@@ -1,0 +1,48 @@
+.cart-total-card {
+    /* width: 100%;
+    max-width: 400px; */
+    border: 1px solid #e5e5e5;
+    border-radius: 8px;
+    padding: 24px;
+    font-family: "Source Sans Pro", sans-serif !important;
+    background-color: white;
+    box-shadow: 0 0 4px rgba(0,0,0,0.05);
+}
+
+.cart-title {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #002244;
+}
+
+.cart-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+    font-size: 16px;
+    color: #444;
+}
+
+.shipping-text {
+    margin-left: 6px;
+    color: #222;
+    font-size: 14px;
+}
+
+.total-row {
+    font-weight: bold;
+    font-size: 18px;
+    margin-top: 16px;
+    margin-bottom: 20px;
+}
+
+.total-price {
+    color: #007bff;
+}
+
+.checkout-button {
+    padding: 12px 20px;
+    width: 100%;
+    transition: 0.3s;
+}
+

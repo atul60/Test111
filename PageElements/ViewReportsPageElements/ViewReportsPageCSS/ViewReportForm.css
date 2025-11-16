@@ -1,0 +1,264 @@
+.report-form-container {
+  width: 75%;
+  margin: auto;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 8px 10px rgba(0, 0, 0, 0.3);
+  padding: 2rem;
+  box-sizing: border-box;
+  transform: translateY(-35px);
+}
+
+.form-heading {
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.mobile-section {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.input-field {
+  width: 25rem;
+  flex: 1;
+  padding: 0.8rem 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: #f6f6f6;
+  font-size: 1rem;
+  outline: none;
+  margin: 0.5rem 0rem;
+}
+
+.input-field.smallField {
+  width: 7rem;
+}
+
+.send-otp-btn {
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 0 !important;
+}
+
+.send-otp-btn.rbdButton::after {
+  border-radius: 6px;
+}
+.FormDivider {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  margin: auto;
+}
+
+.leftDivider {
+  width: 48%;
+  height: 1px;
+  background-color: #ccc;
+}
+.rightDivider {
+  width: 48%;
+  height: 1px;
+  background-color: #ccc;
+}
+
+.credentials-section {
+  margin-top: 1.5rem;
+  display: flex;
+  gap: 10px;
+  margin-bottom: 1.5rem;
+}
+
+.download-btn {
+  width: 15rem;
+  padding: 0.9rem;
+  margin-top: 0 !important;
+  border: none;
+  border-radius: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+}
+
+.download-btn.rbdButton::after {
+  border-radius: 50px;
+}
+
+.input-wrapper {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1rem;
+  width: 50%;
+}
+
+.input-wrapper label {
+  font-weight: 500;
+  margin-bottom: 0.3rem;
+  font-size: 0.95rem;
+  color: #333;
+}
+
+.viewReportBtnSection {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  margin-top: -1rem;
+  margin-bottom: 1rem;
+}
+
+.reportTextSection {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  gap: 2rem;
+}
+
+.reportTextSection h5 {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  color: #0fb7a4;
+  text-decoration: underline;
+  font-weight: 600;
+}
+.rbdButton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed !important;
+  /* pointer-events: all !important; */
+}
+
+
+
+@media screen and (max-width: 1200px) {
+  .credentials-section {
+    width: 96%;
+  }
+  .input-field {
+    width: 20rem;
+  }
+  .input-field.smallField {
+    width: 6rem;
+  }
+  .report-form-container {
+    width: 90%;
+    padding: 1.5rem;
+    transform: translateY(-60px);
+  }
+
+  .input-field {
+    width: 100%;
+  }
+
+  .input-field.smallField {
+    width: 5rem;
+  }
+
+  .input-wrapper {
+    width: 100%;
+  }
+
+  .download-btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .viewReportImageUpperSection {
+    padding-top: 7rem !important;
+    margin-left: 1rem;
+  }
+  .viewReportImageUpperSection h2{
+    text-align: start;
+    display: none;
+  }
+  .viewReportImageSection{
+    height: 11rem !important;
+    margin-top: -11rem;
+  }
+  .form-heading {
+    font-size: 15px;
+  }
+  .report-form-container {
+    width: 90%;
+    padding: 1rem;
+    transform: translateY(-30px);
+  }
+  .viewReportBtnSection {
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+  }
+
+  .viewReportBtnSection button{
+    font-size: 15px;
+  }
+
+  .mobile-section,
+  .credentials-section,
+  .reportTextSection {
+    flex-direction: column;
+    align-items: stretch;
+    /* gap: 1rem; */
+    width: 100%;
+  }
+
+  .input-field,
+  .input-wrapper,
+  .input-field.smallField {
+    width: -webkit-fill-available;
+  }
+
+  .download-btn {
+    width: 100%;
+  }
+
+  .FormDivider {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .leftDivider,
+  .rightDivider {
+    width: 100%;
+  }
+
+  .reportTextSection h5 {
+    justify-content: center;
+    text-align: center;
+    margin: 0;
+  }
+}
+
+.help-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.help-popup {
+  background: white;
+  border-radius: 10px;
+  padding: 10px;
+  max-width: 90%;
+  max-height: 90%;
+  overflow: auto;
+}
+
+.help-popup img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+

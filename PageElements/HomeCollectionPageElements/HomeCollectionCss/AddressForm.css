@@ -1,0 +1,265 @@
+/* --------------------------
+   MAIN WRAPPER
+-------------------------- */
+.address-form-main {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 30px;
+  background: #f9f9f9 url("https://www.transparenttextures.com/patterns/white-wall-3.png");
+  padding: 40px 50px;
+  max-width: 1200px;
+  margin: 40px auto;
+  border-radius: 16px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+  font-family: "Poppins", sans-serif;
+  animation: fadeIn 0.5s ease;
+}
+
+/* --------------------------
+   LEFT - BASIC INFO BOX
+-------------------------- */
+.basic-info-box {
+  flex: 0 0 300px;
+  background: linear-gradient(145deg, #ffffff, #f2f8f7);
+  border-radius: 20px;
+  padding: 18px 20px;
+  box-shadow: 0 6px 20px rgba(0, 150, 136, 0.15);
+  border: 1px solid #e0f2f1;
+  transition: all 0.3s ease;
+}
+
+.basic-info-box:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(0, 150, 136, 0.25);
+}
+
+.basic-info-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.basic-info-header h3 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #00b4aa;
+}
+
+.edit-btn {
+  background-color: #00b4aa;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 6px 14px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.edit-btn:hover {
+  background-color: #00b4aa;
+  transform: scale(1.05);
+}
+
+.basic-info-details {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.info-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+
+.info-label {
+  font-weight: 500;
+  color: #333;
+  flex-shrink: 0;
+}
+
+.info-value {
+  color: #333;
+  font-weight: 500;
+  text-align: right;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+  max-width: 60%;
+}
+
+/* --------------------------
+   RIGHT - ADDRESS FORM
+-------------------------- */
+.address-form {
+  flex: 1;
+}
+
+.form-heading {
+  font-size: 1.6rem;
+  color: #00b4aa;
+  font-weight: 500;
+  margin-bottom: 30px;
+}
+
+/* Address + Landmark in one row */
+.form-row.address-landmark {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+/* State + City + Pincode + Landmark in one row */
+.form-row.state-city-pincode-landmark {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #444;
+  margin-bottom: 6px;
+}
+
+.form-group label span {
+  color: #d32f2f;
+}
+
+.form-group input,
+.form-group select {
+  background-color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 14px 12px;
+  font-size: 0.95rem;
+  color: #222;
+  transition: all 0.25s ease;
+  outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+  background-color: #e7f2f0;
+  box-shadow: 0 0 0 3px rgba(0, 150, 136, 0.15);
+}
+
+/* --------------------------
+   LOCATION BUTTON
+-------------------------- */
+.location-btn-row {
+  margin-top: 20px;
+}
+
+/* .location-btn {
+  background-color: #00b4aa;
+  color: white;
+  font-size: 1rem;
+  font-weight: 500;
+  padding: 14px 30px;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 10px rgba(0, 150, 136, 0.2);
+} */
+.location-btn {
+  background-color: #00b4aa;
+  color: white;
+  font-size: 1rem;
+  font-weight: 500;
+  /* padding: 14px 8px; */
+  border: none;
+  /* border-radius: 30px; */
+  cursor: pointer;
+  transition: all 0.3s ease;
+  /* box-shadow: 0 3px 10px rgba(0, 150, 136, 0.2); */
+}
+/* --------------------------
+   SET LOCATION BUTTON
+-------------------------- */
+.form-row.state-city-pincode-landmark .form-group button {
+  background-color: #00b4aa;
+  color: white;
+  font-size: 0.95rem;
+  font-weight: 500;
+  padding: 16px 25px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 8px rgba(0, 150, 136, 0.2);
+  margin-top: 24px; /* aligns with inputs */
+}
+
+.form-row.state-city-pincode-landmark .form-group button:hover {
+  background-color: #00796b;
+  transform: translateY(-2px);
+}
+
+
+.location-btn:hover {
+  background-color: #00796b;
+  transform: translateY(-2px);
+}
+
+/* Full width for single input */
+.form-row.single .form-group.full-width {
+  grid-column: 1 / -1; /* spans entire row */
+}
+
+/* --------------------------
+   RESPONSIVE
+-------------------------- */
+@media (max-width: 1200px) {
+  .form-row.state-city-pincode-landmark,
+  .form-row.address-landmark {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .address-form-main {
+    flex-direction: column;
+    padding: 30px 20px;
+  }
+
+  .basic-info-box {
+    width: 100%;
+    margin-bottom: 25px;
+  }
+
+  .form-row.state-city-pincode-landmark,
+  .form-row.address-landmark {
+    grid-template-columns: 1fr;
+  }
+
+  .location-btn {
+    width: 100%;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

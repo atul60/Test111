@@ -1,0 +1,164 @@
+
+.bhc-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.bhc-header {
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.bhc-title {
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.bhc-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+.bhc-form-wrapper {
+  padding: 10px;
+}
+
+.bhc-form-heading {
+  font-size: 1.4rem;
+  margin-bottom: 16px;
+}
+
+.bhc-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.bhc-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.bhc-input-group {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.bhc-input-group input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.bhc-input-group input:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+.bhc-label {
+  font-size: 0.9rem;
+  margin-bottom: 6px;
+}
+
+.bhc-gender-options {
+  display: flex;
+  gap: 12px;
+  font-size: 0.9rem;
+}
+
+.bhc-action-buttons {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.bhc-btn {
+  background: #007bff;
+  color: #fff;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background 0.3s ease;
+}
+
+.bhc-btn:hover {
+  background: #0056b3;
+}
+
+.bhc-btn.reset {
+  background: #dc3545;
+}
+
+.bhc-btn.reset:hover {
+  background: #a71d2a;
+}
+
+.bhc-time-slot {
+  margin-top: 6px;
+  font-size: 0.85rem;
+  color: #333;
+}
+
+.bhc-footer-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+
+@media (max-width: 768px) {
+  .bhc-row {
+    flex-direction: column; /* stack inputs vertically */
+  }
+
+  .bhc-gender-options {
+    gap: 8px;
+  }
+
+  .bhc-action-buttons,
+  .bhc-footer-buttons {
+    flex-direction: column; /* stack buttons */
+  }
+
+  .bhc-btn {
+    width: 100%; /* full width buttons */
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .bhc-container {
+    padding: 10px;
+  }
+
+  .bhc-card {
+    padding: 15px;
+  }
+
+  .bhc-title {
+    font-size: 1.4rem;
+  }
+
+  .bhc-form-heading {
+    font-size: 1.1rem;
+  }
+
+  .bhc-input-group input {
+    padding: 8px;
+    font-size: 0.85rem;
+  }
+
+  .bhc-btn {
+    padding: 8px 10px;
+    font-size: 0.8rem;
+  }
+
+  .bhc-time-slot {
+    font-size: 0.8rem;
+  }
+}

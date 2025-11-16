@@ -1,0 +1,239 @@
+/* Container */
+.corporateAndEnquiryContainer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  padding: 2rem 5rem !important;
+  background-color: #fff;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Left Section */
+.ceLeftSection {
+  flex: 1;
+  min-width: 300px;
+  padding-right: 1rem;
+}
+.ceLeftSection p,
+h3 {
+  font-size: 15px;
+  color: #555;
+  line-height: 1.6;
+  text-align: justify;
+  margin-bottom: 1rem;
+}
+
+.WellnessHeading {
+  color: #0ca9a3;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+}
+
+/* Right Section Wrapper */
+.ceRightSectionContent {
+  width: 35%;
+}
+
+/* Right Section Box */
+.ceRightSection {
+  padding: 2rem;
+  border: 2px solid #0ca9a3;
+  border-radius: 18px;
+  background-color: #f9f9f9;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.05);
+}
+
+/* Form Title */
+.ceRightSectionContent h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #000;
+  margin-bottom: 1rem;
+}
+
+/* Form Input Fields */
+.enquiryForm input,
+.enquiryForm textarea {
+  /* width: 90%; */
+  padding: 12px 18px;
+  margin-bottom: 1rem;
+  border: none;
+  border-radius: 30px;
+  background-color: #f0f0f0;
+  font-size: 14px;
+  color: #222;
+}
+.message {
+  width: 23rem;
+}
+
+.input-icon-group {
+  position: relative;
+  display: flex;
+  align-items: center;
+  /* margin-bottom: 1rem; */
+}
+
+.input-icon {
+  position: absolute;
+  /* top: 50%; */
+  left: 12px;
+  transform: translateY(-50%);
+  color: #888;
+  font-size: 16px;
+  pointer-events: none;
+}
+
+.input-icon-group input {
+  width: 23rem;
+  padding: 15px 10px 15px 40px;
+  border-radius: 50px;
+  font-size: 14px;
+  display: flex;
+}
+
+.enquiryForm textarea {
+  resize: none;
+  border-radius: 14px;
+}
+
+.form-label {
+  margin: 2rem 0rem !important;
+  font-weight: bold;
+  font-size: 14px;
+  display: block;
+  color: #000000;
+}
+
+.checkbox-group {
+  margin-bottom: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 14px;
+  color: #222;
+}
+
+/* Checkbox Labels */
+.enquiryForm label {
+  font-weight: 500;
+  font-size: 14px;
+  color: #333;
+  display: block;
+  margin-bottom: 6px;
+}
+
+/* Checkbox Input */
+.enquiryForm input[type="checkbox"] {
+  margin-right: 20px;
+  transform: scale(2);
+  accent-color: #0ca9a3;
+}
+
+/* Button */
+.enquiryForm button {
+  background-color: #0ca9a3;
+  color: #fff;
+  padding: 12px;
+  border: none;
+  border-radius: 30px;
+  width: 100%;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.enquiryForm button:hover {
+  background-color: #08918d;
+}
+
+@media (max-width: 1200px) {
+  .input-icon-group input {
+    width: 80%;
+    margin: auto;
+  }
+  .enquiryForm textarea {
+    width: 200px;
+  }
+  .ceRightSectionContent h3 {
+    display: flex;
+    justify-content: center;
+    font-size: 1.1rem;
+  }
+  .WellnessHeading {
+    font-size: 1.3rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .input-icon-group input[type="text"] {
+    padding: 15px 10px 15px 40px;
+    border-radius: 50px;
+    font-size: 14px;
+    display: flex;
+  }
+  .input-icon-group input, .input-icon-group input[type="text"]{
+    padding-left: 50px;
+  }
+  .input-icon {
+    margin-left: 1rem;
+    top: 50%;
+    padding-right: 1rem;
+  }
+  .ceRightSection {
+    padding: 1rem;
+  }
+  .input-icon-group {
+    margin-bottom: 1rem;
+  }
+  .enquiryForm label {
+    font-size: 12px !important;
+    display: flex;
+  }
+  .enquiryForm input[type="checkbox"] {
+    transform: scale(1);
+    margin: auto;
+  }
+  .ceLeftSection .WellnessHeading {
+    margin-top: 3rem;
+    margin-bottom: 1rem;
+  }
+  .corporateAndEnquiryContainer {
+    display: flex;
+    flex-direction: column;
+    margin: 0 !important;
+    padding: 0 2rem !important;
+  }
+  .corporateAndEnquiryContainer p {
+    font-size: 15px;
+    line-height: 1.5;
+  }
+  .ceLeftSection {
+    width: 100%;
+    max-width: 400px !important;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .ceRightSectionContent {
+    width: 100%;
+    margin: auto;
+  }
+  .ceRightSectionContent h2 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 3rem;
+  }
+}

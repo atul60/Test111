@@ -1,0 +1,140 @@
+.collectionContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  /* width: 90%; */
+  /* margin: auto; */
+  background-image: url("../../../Assets/HomeCollectionbg1.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  /* border-radius: 40px; */
+  height: 30rem;
+  margin-top: -10rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.collectionTitle {
+  width: 70%;
+  margin-bottom: 1rem !important;
+}
+
+.upperTextSection p {
+  font-size: 1.4rem;
+}
+
+.collectionUpperSection {
+  width: 90%;
+  position: relative;
+}
+
+.upperTextSection {
+  width: 50%;
+  transform: translateY(125px);
+}
+
+.collectionLowerSec {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  width: 100%;
+  margin-top: 8rem;
+}
+
+.pngSection {
+  display: none;
+  width: 25%;
+  transform: translate(100px, -40px);
+  position: relative;
+}
+
+.pngSection img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.secondPngSection {
+  display: none;
+  width: 55%;
+  transform: translate(245px, 20px);
+  position: relative;
+}
+
+.secondPngSection img {
+  display: none;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.dottetLine {
+  font-size: 3rem;
+  position: absolute;
+  left: 0;
+  transform: translate(-100px, 310px);
+  color: #333;
+}
+
+
+@keyframes modalFadeIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.modal-box {
+  animation: modalFadeIn 0.3s ease-out forwards;
+}
+
+
+@media (max-width: 768px) {
+  .collectionContainer {
+    width: 95%;
+    height: auto;
+    padding: 2rem 1rem;
+  }
+
+  .collectionTitle {
+    width: 100%;
+    text-align: center;
+  }
+
+  .upperTextSection {
+    width: 100%;
+    transform: none;
+    text-align: center;
+  }
+
+  .upperTextSection p {
+    font-size: 1.1rem;
+    padding: 0 1rem;
+  }
+
+  .collectionLowerSec {
+    flex-direction: column;
+    gap: 1.5rem;
+    margin-top: 4rem;
+  }
+
+  .pngSection,
+  .secondPngSection {
+    width: 90%;
+    transform: none;
+  }
+
+  .dottetLine {
+    font-size: 2rem;
+    transform: none;
+    position: static;
+    text-align: center;
+    margin-top: 1rem;
+  }
+}

@@ -1,0 +1,170 @@
+.ourExpSection {
+  margin: 2rem 4rem;
+}
+
+.ourExpSecPara {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.ourExpSecPara p {
+  margin: 0 !important;
+}
+
+.expertise-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+  padding: 0 4rem;
+}
+
+.expertise-card {
+  background-color: #f9f9f9;
+  border: 1px solid #e6e6e6;
+  padding: 25px 20px;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  text-align: left;
+}
+
+.expertise-card:hover {
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+}
+
+.icon {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.expertise-card h4 {
+  font-size: 17px;
+  font-weight: 600;
+  margin: 10px 0;
+  color: #111;
+}
+
+.expertise-card p {
+  font-size: 13px;
+  color: #444;
+  line-height: 1.5;
+  text-align: justify;
+}
+
+.icon-wrapper {
+  width: 3rem;
+  height: 3rem;
+  padding: 1rem;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@media (max-width: 1200px) {
+  .expertise-card p {
+    text-align: left;
+  }
+  .ourExpSection {
+    margin: 4rem;
+  }
+  .ourExpSecPara p {
+    width: 100%;
+  }
+  .expertise-cards {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    padding: 0;
+  }
+  .icon-wrapper {
+    width: 1.5rem;
+    height: 1.5rem;
+  }
+}
+
+@media (max-width: 1282px) {
+  .ourExpSecPara p {
+    width: 100%;
+  }
+}
+
+@media (max-width: 1024px) {
+  .ourExpSection {
+    margin: 2rem;
+  }
+
+  .expertise-cards {
+    padding: 0 1rem;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  }
+
+  .expertise-card {
+    padding: 20px 15px;
+  }
+
+  .icon {
+    font-size: 1.5rem;
+  }
+
+  .icon-wrapper {
+    width: 2.5rem;
+    height: 2.5rem;
+    padding: 0.75rem;
+  }
+}
+
+/* ----------- Mobile View ----------- */
+@media (max-width: 768px) {
+  .ourExpSection {
+    margin: 1.5rem;
+  }
+
+  .ourExpSecPara {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .expertise-cards {
+    grid-template-columns: 1fr;
+    padding: 0 1rem;
+    gap: 15px;
+  }
+
+  .expertise-card {
+    text-align: center;
+  }
+
+  .expertise-card p {
+    text-align: center;
+    font-size: 12.5px;
+  }
+
+  .icon-wrapper {
+    margin: 0 auto 10px;
+  }
+}
+
+/* ----------- Small Phones ----------- */
+@media (max-width: 480px) {
+  .ourExpSection {
+    margin: 1rem;
+  }
+
+  .expertise-card h4 {
+    font-size: 15px;
+  }
+
+  .expertise-card p {
+    font-size: 12px;
+    text-align: justify;
+  }
+
+  .icon {
+    font-size: 1.3rem;
+  }
+
+  .icon-wrapper {
+    width: 2rem;
+    height: 2rem;
+    padding: 0.5rem;
+  }
+}

@@ -1,0 +1,111 @@
+.hero-float-icons {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  pointer-events: auto;
+  bottom: 20px;
+  right: -5px;
+  z-index: 5;
+}
+
+.icon-circle {
+  border: none;
+  background-color: #c3e9dd;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.2s;
+  /* animation: pulse-shake 2s infinite; */
+}
+
+.icon-circle:hover {
+  transform: scale(1.06);
+}
+
+@keyframes pulse-shake {
+  0% {
+    transform: scale(1) rotate(0deg);
+  }
+  20% {
+    transform: scale(1.07) rotate(-10deg);
+  }
+  40% {
+    transform: scale(1.05) rotate(5deg);
+  }
+  60% {
+    transform: scale(1.07) rotate(-10deg);
+  }
+  80% {
+    transform: scale(1.05) rotate(3deg);
+  }
+  100% {
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+.sticky-buttons {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  gap: 10px;
+  z-index: 9999;
+}
+
+.sticky-btn {
+  padding: 10px 15px;
+  background-color: #56d6ca;
+  color: white;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+}
+
+.sticky-btn:hover {
+  background-color: #3cbeb1;
+  transform: scale(1.05);
+}
+
+/* @media (max-width: 600px) {
+  .sticky-buttons {
+    bottom: 15px;
+    right: 15px;
+    flex-direction: column;
+  }
+} */
+
+.cart-btn {
+  position: relative;
+}
+
+.cart-badge {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  background-color: red;
+  color: white;
+  font-size: 11px;
+  font-weight: bold;
+  padding: 2px 6px;
+  border-radius: 50%;
+  z-index: 1;
+}
+
+@media (max-width: 768px) {
+  .hero-float-icons {
+    bottom: 4px;
+    right: 30px;
+  }
+  .sticky-buttons {
+    bottom: 70px;
+    right: -20px;
+    flex-direction: column;
+  }
+}

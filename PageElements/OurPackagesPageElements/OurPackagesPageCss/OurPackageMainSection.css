@@ -1,0 +1,431 @@
+.cardLowerSec .addCartBtn {
+  background-color: transparent !important;
+  border: 1px solid #0fb7a4 !important;
+  color: #0fb7a4;
+}
+.cardLowerSec .addCartBtn:hover {
+  color: white;
+}
+
+.cardLowerSec button {
+  margin: 0 !important;
+}
+
+.logoimg {
+  transform: translate(0px, 5px) !important;
+}
+.priceSection {
+  font-family: "Merriweather", serif;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.mainPackageCardSection {
+  display: flex;
+  justify-content: right;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin-top: 4rem;
+}
+.testAndCompSpan {
+  padding: 5px 14px !important;
+}
+
+.cardsMiddleSec h4 {
+  /* color: red; */
+  font-weight: 700 !important;
+  font-size: 12px !important;
+  margin-bottom: 1.5rem !important;
+  font-family: sans-serif !important;
+}
+.packageBodySection {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+  justify-content: space-between;
+}
+
+.filterSection {
+  flex: 1;
+  max-width: 300px;
+  padding: 1rem;
+  border: 1px solid #939393;
+  border-radius: 25px;
+  background: #f9f9f9;
+  height: 18rem;
+  margin-top: 4rem;
+  width: 270px;
+}
+
+.filterSection label {
+  display: block;
+  margin: 1rem 0;
+}
+
+.filterSection select {
+  width: 100%;
+  background-color: #edefef;
+  border: none;
+  padding: 11px;
+  font-size: 16px;
+  border-radius: 7px;
+}
+
+.resetBtn {
+  margin-top: 1rem;
+  padding: 0.4rem 1rem;
+  background-color: #01cab8;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 17px;
+}
+
+.mainPackageCardSection {
+  flex: 3;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.5rem;
+  max-width: 75%;
+}
+
+.midNavButtons {
+  width: 75% !important;
+}
+
+.pagination {
+  margin-top: 1.5rem;
+  text-align: center;
+  grid-column: 1/-1;
+}
+
+.pagination button {
+  margin: 0 5px;
+  padding: 8px 12px;
+  border: 1px solid #797979;
+  cursor: pointer;
+  border-radius: 15px;
+  width: 3rem;
+  height: 3rem;
+  font-size: 1.5rem;
+  background-color: white;
+}
+
+.pagination .activePage {
+  background-color: #0ca798;
+  color: white;
+  font-weight: bolder;
+  border: none;
+}
+
+.filterHeader {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 500;
+  font-size: 16px;
+  margin-bottom: 0.5rem;
+  justify-content: space-between;
+}
+
+.mainPackageCard {
+  margin-bottom: 3rem;
+  /* height: 21rem; */
+}
+
+.mainLeftDoctorImage {
+  margin-top: 5rem;
+}
+
+.cardLowerSec .CardLowerSecBtn {
+  width: 50% !important;
+}
+
+.cardLowerRigntSec {
+  /* display: flex;
+  justify-content: c;
+  align-items: center;
+  gap: 3px; */
+  margin-bottom: 1rem;
+}
+.cardLowerRigntSec input,
+label {
+  cursor: pointer;
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.modal-content.compareModal {
+  background: white;
+  padding: 2rem;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 500px;
+  text-align: center;
+}
+
+.compareButton,
+.closeCompareBtn {
+  margin-top: 1rem;
+  padding: 10px 20px;
+  background-color: #0ca798;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.compareModalToggleBtnWrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 1.5rem;
+}
+
+.compareToggleBtn {
+  background-color: #0ca798;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+}
+
+.filterButtonsSec {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.filterButtonsSec .rbdButton {
+  margin-top: 0 !important;
+}
+
+
+.filter-class{
+   display: inline-flex;
+   align-items: center;
+   margin: 0 0 5px 0;
+   padding: 4px;
+   
+   cursor: pointer;
+   font-size: 14px;
+   color: #01cab8;
+
+}
+/* .mobileDropdown {
+  display: none;
+} */
+/* For the card wrapper inside slider */
+
+@media (max-width: 1300px) {
+  .mainPackageCard .cornerImage {
+    margin: 1rem 0;
+  }
+  .packageBodySection {
+    margin: 0 3rem;
+  }
+  .mainPackageCard img {
+    transform: translate(45px, -26px);
+  }
+  .mainpackageTitlePack {
+    display: flex;
+    align-items: center;
+  }
+  .mainPackageCard {
+    max-height: none;
+    width: 14rem;
+  }
+  .filterSection {
+    width: 80%;
+    margin-top: 2rem;
+    height: auto;
+  }
+}
+
+@media (max-width: 1200px) {
+  .mainPackageCard .cornerImage {
+    margin: 1rem 0;
+  }
+  .packageBodySection {
+    margin: 0 3rem;
+  }
+  .mainPackageCard img {
+    transform: translate(45px, -26px);
+  }
+  .mainpackageTitlePack {
+    display: flex;
+    align-items: center;
+  }
+
+  .card-service-name {
+  font-size: 1.25rem;      /* around 20px */
+  font-weight: 600;        /* semi-bold, not too loud */
+  color: #333333;          /* softer than pure black */
+  margin: 0.5rem 0;
+  line-height: 1.3;
+  letter-spacing: 0.3px;   /* gives modern feel */
+  text-align: left;
+  position: relative;
+  padding-left: 8px;
+}
+
+.card-service-name::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.2rem;
+  bottom: 0.2rem;
+  width: 4px;
+  background: #0fb7a4;  /* your theme teal accent */
+  border-radius: 2px;
+}
+
+
+  .filterSection {
+    width: 80%;
+    margin-top: 2rem;
+    height: auto;
+  }
+
+  .mainPackageCardSection {
+    flex: 1;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2rem;
+  }
+
+  .midNavButtons {
+    width: 100% !important;
+  }
+
+  .mainPackageCard {
+    max-height: fit-content;
+    width: 15rem;
+  }
+
+  .pagination {
+    margin-top: 2rem;
+  }
+
+  .pagination button {
+    width: 2.5rem;
+    height: 2.5rem;
+    font-size: 1.2rem;
+  }
+
+  .mainLeftDoctorImage {
+    margin-top: 2rem;
+    width: 100%;
+  }
+}
+
+@media (max-width: 430px) {
+  .mainPackageCardSection {
+    grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+  }
+  .cardLowerRigntSec label {
+    font-size: 14px !important;
+  }
+  .cardLowerRigntSec {
+    display: flex;
+    width: fit-content;
+    gap: 5px;
+  }
+  .cardLowerRigntSec input {
+    display: flex;
+    width: fit-content;
+    margin: 0;
+    padding: 0;
+  }
+  .packageBodyLeftSection {
+    width: 100%;
+  }
+  .filterSection {
+    width: 80%;
+    margin: auto;
+  }
+  .carouselCardWrapper {
+    /* padding: 0 12px; */
+    /* box-sizing: border-box; */
+    display: flex;
+    justify-content: center;
+    display: flex;
+    justify-items: center;
+    align-items: center;
+    /* transition: transformX(10px); */
+    margin: auto;
+  }
+
+  .packageCard.mainPackageCard {
+    /* width: 100%; */
+    max-width: 400px;
+    margin: 0 auto;
+  }
+
+  .mainLeftDoctorImage img {
+    display: none;
+  }
+  .packageBodySection {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    width: 100%;
+  }
+  .midNavButtons {
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .midNavButtons button {
+    display: none;
+  }
+
+  .mobileDropdown {
+    display: block;
+    width: 90%;
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 8px;
+    border: 1px solid #939393;
+    background: whitesmoke;
+  }
+  .mainPackageCardSection {
+    max-width: 100%;
+  }
+}
+
+.buttonContainer .columnView {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  align-items: center;
+}
+.buttonContainer {
+  display: contents;
+}
+
+@media (max-width: 480px) {
+  .navBtn {
+    width: 90%;
+    font-size: 13px;
+    padding: 0.5rem 0.8rem;
+  }
+}

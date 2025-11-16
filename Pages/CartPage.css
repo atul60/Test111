@@ -1,0 +1,130 @@
+.cartContainer {
+  display: flex;
+  flex-direction: column;
+  padding: 2rem;
+  background-color: #f5f7fa;
+  font-family: "Source Sans Pro", sans-serif !important;
+}
+.cartContainer h2 {
+  display: flex;
+  justify-content: center;
+}
+
+.cartTableSection {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.cartTableLeft {
+  flex: 2;
+  background: #ffffff;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.06);
+}
+
+.cartTotalSection {
+  flex: 1;
+  background: #ffffff;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.06);
+  min-width: 300px;
+}
+
+.cart-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+.cart-table th,
+.cart-table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.cart-table th {
+  background-color: #e6fcf8;
+  font-weight: 600;
+  text-align: left;
+}
+
+.product-cell {
+  font-weight: 500;
+}
+
+.remove-btn {
+  background: transparent;
+  border: none;
+  color: #f44336;
+  cursor: pointer;
+  transition: color 0.3s ease;
+  font-weight: 400;
+}
+
+.remove-btn:hover {
+  color: #d32f2f;
+}
+
+.defaultTable {
+  text-align: center;
+  padding: 4rem;
+  font-size: 1.5rem;
+  color: #666;
+}
+
+/* mobile resp */
+
+@media (max-width: 430px) {
+  .cartContainer {
+    padding: 1rem;
+  }
+
+  .cartContainer h2 {
+    font-size: 1.4rem;
+    text-align: center;
+    margin-top: 0;
+  }
+
+  .cartTableSection {
+    flex-direction: column;
+    gap: 1.2rem;
+  }
+
+  .cartTableLeft{
+    width: 90%;
+    margin: auto;
+  }
+  .cartTotalSection {
+    flex: 1 1 100%;
+    /* width: 100%; */
+    min-width: unset;
+    padding: 1rem;
+    box-shadow: none;
+    border-radius: 8px;
+  }
+
+  .cartTableLeft {
+    overflow-x: auto;
+  }
+
+  .cart-table {
+    margin-top: 0.5rem;
+    min-width: 500px; /* Ensure scroll if screen is narrower */
+  }
+
+  .cart-table th,
+  .cart-table td {
+    padding: 8px;
+    font-size: 13px;
+  }
+
+  .defaultTable {
+    padding: 2rem 1rem;
+    font-size: 1.2rem;
+  }
+}

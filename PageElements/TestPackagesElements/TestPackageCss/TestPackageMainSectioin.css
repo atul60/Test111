@@ -1,0 +1,239 @@
+
+.rbdButton.addCartBtn.added {
+  background-color: #a6a6a6!important;
+  color: white !important;
+}
+
+
+.mobile-booking-options {
+  padding: 1rem;
+  background-color: white;
+}
+
+.mobile-search-input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+}
+
+.mobile-option {
+  display: flex;
+  align-items: center;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #eee;
+  cursor: pointer;
+}
+
+.mobile-option-icon {
+  margin-right: 1rem;
+}
+
+.mobile-option-text p {
+  margin: 0;
+  color: #555;
+  font-size: 0.85rem;
+}
+
+.mobil-option-right{
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.mobileTestButtons{
+  margin-top: 1rem;
+  margin-bottom: -3rem;
+}
+
+.searchBarWrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 1rem;
+  border-radius: 50px;
+  padding: 8px 15px;
+  border: 2px solid #0ca798;
+  flex-wrap: wrap;
+  align-items: center;
+  background-color: #fff;
+  max-width: 70%;
+  margin: auto;
+}
+
+.searchBarWrapper input {
+  background-color: #0000;
+  border: none;
+  font-size: 16px;
+  outline: none;
+  padding: 8px;
+}
+.searchBarWrapper button {
+  align-items: center;
+  border-radius: 30px;
+  display: flex;
+  font-size: 16px;
+  padding: 8px 20px;
+  margin-top: 0 !important;
+}
+
+.searchBarWrapper button:hover {
+  transform: translateY(0px) !important;
+}
+
+.cartContainer {
+  display: flex;
+  flex-direction: column;
+  padding: 2rem;
+  background-color: #f5f7fa;
+  font-family: "Segoe UI", sans-serif;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+.cartContainer h2 {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  text-align: center;
+}
+
+.cartTableSection {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.cartTableLeft {
+  flex: 2;
+  background: #ffffff;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.06);
+  min-width: 300px;
+  overflow-x: auto;
+}
+
+.cartTotalSection {
+  flex: 1;
+  background: #ffffff;
+  padding: 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.06);
+  min-width: 280px;
+  max-width: 100%;
+}
+
+.cart-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  min-width: 500px; /* Makes sure it scrolls horizontally only within parent */
+}
+
+.cart-table th,
+.cart-table td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.cart-table th {
+  background-color: #e6fcf8;
+  font-weight: 600;
+}
+
+.product-cell {
+  font-weight: 500;
+}
+
+.remove-btn {
+  background: transparent;
+  border: none;
+  color: #f44336;
+  cursor: pointer;
+  transition: color 0.3s ease;
+  font-weight: 400;
+}
+
+.remove-btn:hover {
+  color: #d32f2f;
+}
+
+.defaultTable {
+  text-align: center;
+  padding: 4rem;
+  font-size: 1.5rem;
+  color: #666;
+}
+
+/* .cardsContainer {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1rem;
+  align-items: stretch;
+} */
+
+@media (max-width: 768px) {
+  .searchBarWrapper {
+    padding: 8px 15px;
+    max-width: 100%;
+    flex-wrap: nowrap;
+    padding: 2px 2px;
+  }
+
+  .searchBarWrapper input {
+    padding: 8px;
+    width: 10rem;
+  }
+  .searchIcontest{
+    display: none;
+  }
+  .searchBarWrapper button{
+    padding: 8px 6px;
+  }
+}
+
+/* Mobile Responsive Adjustments */
+/* @media screen and (max-width: 768px) {
+  .cartTableSection {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .cartTableLeft,
+  .cartTotalSection {
+    width: 100%;
+    min-width: unset;
+    padding: 1rem;
+  }
+
+  .cart-table {
+    min-width: 100%;
+    overflow-x: auto;
+    display: block;
+  }
+
+  .cart-table tr {
+    display: block;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid #ddd;
+  }
+
+  .cart-table td {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px;
+    text-align: right;
+  }
+
+  .cart-table td::before {
+    content: attr(data-label);
+    float: left;
+    font-weight: bold;
+    color: #333;
+  }
+} */

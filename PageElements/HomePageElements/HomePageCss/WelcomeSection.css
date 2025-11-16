@@ -1,0 +1,352 @@
+.imageIcon img,
+.mobileCardBtn img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+}
+
+.fade-left,
+.fade-right {
+  opacity: 0;
+  transform: translateX(40px);
+  transition: all 0.7s ease-out;
+}
+
+.fade-right {
+  transform: translateX(-40px);
+}
+
+.fade-left.animate,
+.fade-right.animate {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.rbdButton {
+  margin-top: 1rem !important;
+}
+
+.WelcomeContainer {
+  width: 90%;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  padding: 40px 0;
+  align-items: start;
+  margin-bottom: 4rem;
+}
+
+.cardUpperSection {
+  display: flex;
+  justify-content: space-between;
+}
+
+.leftWelcomeSection {
+  max-width: 100%;
+  min-width: 300px;
+}
+
+.leftWelcomeSection h2 {
+  font-size: 48px;
+  margin-bottom: 16px;
+  font-weight: 100;
+  font-weight: 600 !important;
+  line-height: 24px !important;
+  color: black !important;
+}
+
+.leftBottomWelcomeSection {
+  display: grid;
+  grid-template-columns: 2fr 2fr;
+  gap: 2rem;
+  max-width: 85%;
+}
+
+.RBIntro {
+  font-size: 17px;
+  width: 80%;
+  color: #687276;
+  margin-bottom: 32px;
+  line-height: 1.6;
+}
+
+.cardUpSection {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.cardsSection {
+  width: 100%;
+  height: 12rem;
+  padding: 1.5rem;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.cardsSection:hover {
+  transform: translateY(-5px);
+}
+
+.cardsSection svg {
+  font-size: 24px;
+  color: #00a98f;
+}
+
+.cardsSection h4 {
+  font-size: 1.4rem;
+  margin-bottom: 8px;
+  color: #020202;
+}
+
+.cardsSection p {
+  font-size: 15px;
+  color: #687276;
+  line-height: 1.5;
+}
+
+.rightWelcomeSection {
+  background-color: #eff7f5;
+  padding: 30px 25px;
+  border-radius: 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  min-width: 280px;
+  margin-top: 150px;
+}
+
+.rightWelcomeSection h3 {
+  font-size: 2rem;
+  margin-bottom: 25px;
+  font-weight: 100;
+}
+
+.rightWelcomeSection form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.iconBackground {
+  /* background-color: rgb(24, 0, 146) !important; */
+  width: 50px;
+  height: 50px;
+  color: white !important;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.rightWelcomeSection input,
+.rightWelcomeSection textarea {
+  padding: 12px 16px;
+  border: none;
+  border-radius: 8px;
+  font-size: 17px;
+  font-family: inherit;
+  background-color: white;
+  box-shadow: 0 6px 10px rgba(0, 0, 0, 0.1);
+}
+
+.cardsSection {
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.2s ease, background-color 0.4s ease;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.cardsSection::before {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(270deg, #00a98f, #003588, #00a98f, #003588);
+  background-size: 400% 400%;
+  filter: brightness(0.9);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+  border-radius: 20px;
+  z-index: 0;
+  animation: gradientMove 10s ease infinite;
+}
+
+.cardsSection:hover::before {
+  opacity: 0.15;
+}
+
+.cardsSection:hover {
+  transform: scale(1.02);
+  background-color: #ffffff !important;
+}
+
+.cardsSection > * {
+  position: relative;
+  z-index: 1;
+}
+
+@keyframes gradientMove {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.mobileButtonsRow {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.mobileCardBtn {
+  width: 7rem;
+  background-color: #f9f9f9;
+  padding: 1rem;
+  border-radius: 10px;
+  text-align: center;
+  font-size: 14px;
+  color: #333;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+  transition: background-color 0.3s ease;
+}
+
+.mobileCardBtn:hover {
+  background-color: #eee;
+}
+
+.mobileCardBtn span {
+  margin-top: 0.5rem;
+  font-weight: 500;
+}
+
+.iconBackground {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.onlyForMobile {
+  display: none;
+}
+
+@media (max-width: 1400px) {
+  .cardsSection {
+    height: 16rem;
+  }
+  .leftBottomWelcomeSection {
+    max-width: 90%;
+  }
+}
+
+@media (max-width: 1200px) {
+  .leftWelcomeSection h2 {
+    font-size: 40px;
+  }
+  .rightWelcomeSection h3 {
+    font-size: 1.3rem;
+  }
+  .cardsSection {
+    height: 15rem;
+  }
+  .leftBottomWelcomeSection {
+    max-width: 90%;
+  }
+  .cardsSection h4 {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .cardsSection p {
+    font-size: 14px !important;
+    line-height: 1.2 !important;
+  }
+  .cardUpSection {
+    display: flex;
+    flex-direction: column;
+    margin: auto;
+  }
+  .WelcomeContainer {
+    grid-template-columns: 1fr;
+    margin: auto;
+    margin-bottom: 1rem;
+    padding: 1.5rem 0;
+  }
+
+  .leftWelcomeSection,
+  .rightWelcomeSection {
+    max-width: 100%;
+  }
+  .leftWelcomeSection h2 {
+    font-size: 24px;
+    text-align: center;
+  }
+  /* .leftWelcomeSection {
+    margin-top: 6rem;
+  } */
+
+  .RBIntro {
+    width: 100%;
+    text-align: justify;
+    line-height: 1.3;
+    font-size: 15px !important;
+  }
+
+  .leftBottomWelcomeSection {
+    display: flex;
+    flex-direction: column;
+    max-width: 100%;
+  }
+
+  .cardsSection h4 {
+    font-size: 17px;
+    margin-bottom: 8px;
+    color: #003588;
+    width: 100%;
+  }
+
+  .rightWelcomeSection {
+    padding: 30px 25px;
+    /* min-width: 280px; */
+    margin-top: 100px;
+    /* transform: translateX(-5px); */
+    margin-top: 30px;
+  }
+
+  .cardsSection {
+    width: 100%;
+    height: 12rem;
+    padding: 1rem;
+  }
+  .rightWelcomeSection h3 {
+    font-size: 19px;
+    margin-top: 0;
+  }
+  .onlyForMobile {
+    display: block;
+  }
+  .onlyForDesktop {
+    display: none;
+  }
+  .imageIcon img,
+  .mobileCardBtn img {
+    width: 70px;
+    height: 70px;
+  }
+}

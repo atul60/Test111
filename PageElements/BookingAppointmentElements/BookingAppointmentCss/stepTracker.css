@@ -1,0 +1,121 @@
+.step1-tracker {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 2rem auto;
+  max-width: 550px;
+  padding: 2rem;
+  flex-wrap: wrap;
+}
+
+.step1-tracker-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+  position: relative;
+  text-align: center;
+}
+
+.step1-tracker-item:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: 18px;
+  right: -50%;
+  width: 100%;
+  height: 3px;
+  background-color: #dcdcdc;
+  z-index: 0;
+}
+
+.step1-circle {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: #dcdcdc;
+  color: #444;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1;
+  transition: all 0.3s ease;
+}
+
+.step1-active {
+  background-color: #00b894;
+  color: #fff;
+}
+
+.step1-label {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  color: #777;
+  transition: color 0.3s ease;
+}
+
+.step1-active-label {
+  color: #00b894;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .step1-tracker {
+    padding: 1.5rem 1rem;
+    gap: 1rem;
+    /* width: 100%; */
+    margin: auto;
+  }
+
+  .step1-tracker-item:not(:last-child)::after {
+    right: -40%;
+    top: 18px;
+    width: 80%;
+  }
+}
+
+.step1-label {
+  margin-top: 0.5rem;
+  font-size: 0.9rem;
+  color: #777;
+  transition: color 0.3s ease;
+}
+
+.step1-label-top,
+.step1-label-bottom,
+.step1-label-default {
+  display: none;
+}
+
+@media (min-width: 481px) {
+  .step1-label-default {
+    display: block;
+    margin-top: 0.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .step1-tracker-item {
+    position: relative;
+  }
+
+  .step1-label-top.mobile-show {
+    display: block;
+    position: absolute;
+    top: -1.8rem;
+    font-size: 0.75rem;
+    white-space: nowrap;
+  }
+
+  .step1-label-bottom.mobile-show {
+    display: block;
+    position: absolute;
+    top: 2.6rem;
+    font-size: 0.75rem;
+    white-space: nowrap;
+  }
+
+  .step1-label-default {
+    display: none !important;
+  }
+}

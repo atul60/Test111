@@ -1,0 +1,106 @@
+.TermsAndConditionMainContainer {
+  margin-top: 2rem;
+  padding: 2rem 8rem;
+  font-family: "Segoe UI", sans-serif;
+  background-color: #fff;
+}
+  .TermsAndConditionMainContainer {
+    padding: 2rem 5rem;
+    margin-top: 0;
+  }
+
+   .TermsAndConditionMainContainer {
+    padding: 2rem 1rem;
+  }
+    .TermsAndConditionContentWrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.TermsAndConditionCard {
+    /* display: flex; */
+    /* gap: 10px; */
+    /* align-items: flex-start; */
+    background: #f5f7f7;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 4px 12px rgba(28, 122, 118, 0.6);
+    max-width: 1400px;
+}
+
+/* Responsive Design */
+@media (max-width: 968px) {
+    .TermsAndConditionCard {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 768px) {
+    .TermsAndConditionCard {
+        padding: 20px;
+        gap: 25px;
+    }
+}
+.disclaimer{
+    font-size: smaller;
+}
+
+.TextBeforeTermsAndConditions{
+        
+}
+.para{
+font-size: smaller;
+}
+.heading{
+    text-align: center;
+}
+.title{
+    font-size: medium;
+}
+.content{
+    font-size: smaller;
+}
+
+
+/* extra add for beauty */
+/* add extra css for beauty */
+
+
+.terms-and-condition-intro {
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    font-size: 14px;
+    text-align: justify;
+}
+
+
+.terms-and-condition-heading {
+    color: #333;
+    font-size: 16px;
+    margin-top: 25px;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.terms-and-condition-text {
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    font-size: 14px;
+    text-align: justify;
+}
+.terms-and-condition-title {
+    text-align: center;
+    color: #333;
+    font-size: 28px;
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+/* for heading underlined */
+
+
+ .terms-and-condition-page .ourpackageTitle::after {
+ 
+    background-color: white ;
+}

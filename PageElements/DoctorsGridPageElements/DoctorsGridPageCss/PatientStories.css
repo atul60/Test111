@@ -1,0 +1,53 @@
+.storiesSection {
+  padding: 16px;
+  background-color: #fafafa;
+  border-radius: 12px;
+  position: relative;
+}
+
+.story-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.story-card {
+  background: white;
+  padding: 16px;
+  border-radius: 10px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.patient-name {
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 8px;
+}
+
+.story-text {
+  font-size: 14px;
+  color: #444;
+  line-height: 1.6;
+  margin-bottom: 8px;
+}
+
+/* .read-more-btn {
+  background: none;
+  border: none;
+  color: #007bff;
+  cursor: pointer;
+  font-size: 13px;
+  padding: 0;
+} */
+
+.read-more-inline {
+  color: #007bff;
+  cursor: pointer;
+  font-weight: 500;
+  margin-left: 4px;
+  display: inline;
+}
+
+.read-more-inline:hover {
+  text-decoration: underline;
+}

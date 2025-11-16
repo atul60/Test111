@@ -1,0 +1,260 @@
+.appointment-container {
+  width: 80%;
+  margin: auto;
+  padding: 4rem;
+  border-radius: 16px;
+  background-color: #f4f9fc;
+  position: relative;
+}
+
+label {
+  font-size: 15px;
+}
+
+.appointmentHeading {
+  color: #00b4aa;
+  margin-bottom: 3rem;
+  font-size: 2rem;
+  margin-top: 0;
+}
+
+.halfSection {
+  width: 80%;
+}
+
+.appointment-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 75%;
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  /* margin-bottom: 1rem; */
+}
+
+.genderOptions {
+  display: flex;
+  gap: 1rem;
+}
+
+.genderOptions label {
+  font-weight: normal;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  width: 100%;
+  position: relative;
+}
+
+.input-group input.error-input {
+  border: 1px solid #d32f2f !important;
+}
+
+
+/* Style for input and select to look consistent */
+.appointment-form input[type="text"],
+.appointment-form input[type="email"],
+.appointment-form input[type="date"],
+.appointment-form input[type="time"],
+.appointment-form select {
+  flex: 1;
+  padding: 15px;
+  border: none;
+  border-radius: 6px;
+  background-color: #d4e3ef;
+  font-size: 1rem;
+  font-family: inherit;
+  color: #333;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+}
+
+/* Optional: Add arrow styling to select */
+.appointment-form select {
+  background-image: url('data:image/svg+xml;charset=UTF-8,<svg fill="%23333" viewBox="0 0 24 24" width="18" height="18" xmlns="http://www.w3.org/2000/svg"><path d="M7 10l5 5 5-5H7z"/></svg>');
+  background-repeat: no-repeat;
+  background-position: right 1rem center;
+  background-size: 1rem;
+}
+
+/* Fix for older Firefox */
+.appointment-form select:-moz-focusring {
+  color: transparent;
+  text-shadow: 0 0 0 #000;
+}
+
+.location-btn {
+  background-color: #56d6ca;
+  border: none;
+  padding: 10px 20px;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1.4rem;
+  width: 20rem;
+  margin: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+}
+
+.location-btn:hover {
+  background-color: #4ec7bb;
+}
+
+.doctor-img {
+  position: absolute;
+  bottom: -50px;
+  right: -88px;
+  object-fit: contain;
+}
+
+.lowerSectionButton {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3rem;
+}
+
+.lowerSectionButton button {
+  width: 16rem !important;
+}
+.btnLocation {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.btnLocation button {
+  width: 18rem;
+  margin-bottom: 1rem;
+}
+button.rbdButton.reset-Btn {
+  background-color: #d9d9d9;
+  color: #000;
+}
+button.rbdButton.reset-Btn::after {
+  background-color: #c0c0c0;
+}
+
+.timeSlot {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+}
+.onlyForMobileLabel {
+  display: none;
+}
+.error-text {
+  position: absolute;
+  bottom: -18px; 
+  left: 5px;
+  font-size: 12px;
+  color: #d32f2f;
+  pointer-events: none;
+  transition: opacity 0.2s ease-in-out;
+}
+
+
+/* Medium screens */
+@media (max-width: 1350px) {
+  .doctor-img {
+    bottom: -50px;
+    right: -38px;
+  }
+
+  .appointmentHeading {
+    font-size: 1.3rem;
+    margin-bottom: 3rem;
+  }
+
+  label {
+    font-size: 1.1rem !important;
+  }
+
+  .appointment-form input[type="text"],
+  .appointment-form input[type="email"],
+  .appointment-form input[type="date"],
+  .appointment-form select {
+    padding: 10px;
+  }
+}
+
+/* Small screens */
+@media (max-width: 768px) {
+  .appointment-form input[type="text"],
+  .appointment-form input[type="email"],
+  .appointment-form input[type="date"],
+  .appointment-form select {
+    width: -webkit-fill-available;
+  }
+  .onlyForMobileLabel {
+    display: block;
+  }
+  .appointment-container {
+    width: 80%;
+    padding: 2rem;
+  }
+
+  .appointmentHeading {
+    font-size: 24px;
+    margin-bottom: 3rem;
+    text-align: center;
+  }
+
+  .appointment-form {
+    width: 100%;
+  }
+
+  .row {
+    flex-direction: column;
+  }
+
+  .halfSection {
+    width: 100%;
+  }
+
+  .genderOptions {
+    flex-direction: column;
+  }
+  .genderOptions label {
+    font-size: 15px !important;
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: center;
+    align-items: start;
+  }
+
+  .location-btn {
+    width: 100%;
+    font-size: 1.2rem;
+    padding: 0.8rem;
+  }
+
+  .doctor-img {
+    display: none;
+  }
+
+  .lowerSectionButton {
+    font-size: 14px;
+  }
+
+  .lowerSectionButton button {
+    width: 100%;
+    font-size: 1.2rem;
+  }
+
+  .resetBtn {
+    width: 100%;
+    font-size: 1.2rem;
+  }
+}

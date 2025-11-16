@@ -1,0 +1,104 @@
+.DisclaimerMainContainer {
+  margin-top: 2rem;
+  padding: 2rem 8rem;
+  font-family: "Segoe UI", sans-serif;
+  background-color: #fff;
+}
+  .DisclaimerMainContainer {
+    padding: 2rem 5rem;
+    margin-top: 0;
+  }
+
+   .DisclaimerMainContainer {
+    padding: 2rem 1rem;
+  }
+
+  .DisclaimerContentWrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.DisclaimerCard {
+    /* display: flex; */
+    /* gap: 10px; */
+    /* align-items: flex-start; */
+    background: #f5f7f7;
+    border-radius: 12px;
+    padding: 30px;
+    box-shadow: 0 4px 12px rgba(28, 122, 118, 0.6);
+    max-width: 1400px;
+}
+
+/* Responsive Design */
+@media (max-width: 968px) {
+    .DisclaimerCard {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 768px) {
+    .DisclaimerCard {
+        padding: 20px;
+        gap: 25px;
+    }
+}
+.disclaimerTitle{
+margin: 10px;
+padding: 0px;
+text-decoration: underline;
+font-size: large;
+
+}
+.disclaimerBodycontent{
+margin: 0px;
+padding: 0px;
+}
+
+
+.disclaimerPage p {
+  font-weight: normal !important;  /* makes sure it's not bold */
+  font-style: normal;
+  color: #000;                     /* optional */
+}
+
+
+
+/* add extra css for beauty */
+
+.disclaimer-intro {
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    font-size: 14px;
+    text-align: justify;
+}
+
+
+.disclaimer-heading {
+    color: #333;
+    font-size: 16px;
+    margin-top: 25px;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+.disclaimer-text {
+    color: #555;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    font-size: 14px;
+    text-align: justify;
+}
+.disclaimer-title {
+    text-align: center;
+    color: #333;
+    font-size: 28px;
+    margin-bottom: 30px;
+    font-weight: 600;
+}
+
+ .disclaimer-page .ourpackageTitle::after {
+ 
+    background-color: white ;
+}
+

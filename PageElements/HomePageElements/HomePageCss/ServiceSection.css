@@ -1,0 +1,81 @@
+.health-section {
+  position: relative;
+  background-color: white;
+  padding: 3rem 8rem;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.health-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: url("../../../Assets/servicesImages.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  opacity: 0.3;
+  z-index: -1;
+}
+
+.section-title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-top: 40px;
+  color: #000;
+}
+
+.section-content {
+  color: #0FB7A4;
+  line-height: 1.6;
+  margin-top: 10px;
+  font-size: 18px;
+}
+
+.text-link {
+    color: #46b6aa;
+    text-decoration: none;
+    font-weight: 500;
+    margin-right: 5px;
+}
+
+.text-link:hover {
+    /* text-decoration: underline; */
+    color: #3a9c92;
+}
+
+
+@media (max-width: 1200px) {
+  .health-section {
+    padding: 1rem 5rem; /* reduced from 3rem 8rem */
+  }
+
+  .section-title {
+    font-size: 1.3rem; /* reduced from 2rem (~32px) */
+  }
+
+  .section-content {
+    font-size: 15px; /* reduced from 18px */
+  }
+}
+
+@media (max-width: 768px) {
+  .health-section {
+    padding: 14px;
+  }
+
+  .section-title {
+    font-size: 20px;
+    text-align: center;
+    margin-top: 30px;
+  }
+
+  .section-content {
+    font-size: 14px;
+    /* text-align: justify; */
+    line-height: 1.5;
+  }
+}

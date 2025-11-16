@@ -1,0 +1,117 @@
+.status-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.status-modal {
+  width: 100%;
+  max-width: 500px;
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  animation: fadeIn 0.3s ease;
+}
+
+.status-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 8px 14px;
+  border-bottom: 1px solid #eee;
+}
+
+.status-modal-overlay{
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+  z-index: 20000; /* ensure overlay is above page elements */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: fadeIn .15s ease-in;
+  padding: 20px;
+}
+
+.status-modal{
+  width: 100%;
+  max-width: 600px;
+  background: #fff;
+  border-radius: 8px;
+  padding: 18px 18px 22px 18px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  position: relative;
+  z-index: 20001; /* above overlay children */
+  max-height: 80vh;
+  overflow: auto;
+}
+
+.status-modal-header{
+  display: flex;
+  align-items: center;
+  justify-content: flex-start; /* put title and icon together */
+  gap: 10px;
+}
+
+.status-title{
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1;
+}
+
+.close-btn{
+  background: #fff;
+  border: 1px solid rgba(0,0,0,0.08);
+  cursor: pointer;
+  color: #222;
+  font-size: 20px; /* larger icon */
+  width: 48px;
+  height: 48px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.14);
+  padding: 0;
+}
+
+.close-btn svg{
+  width: 20px;
+  height: 20px;
+}
+
+.status-info{
+  margin-top: 12px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px 16px;
+  align-items: start;
+}
+
+.status-list{
+  margin-top: 14px;
+}
+
+.status-report-card{
+  margin-top: 12px;
+  padding: 12px;
+  border-radius: 6px;
+  background: #fbfbfb;
+  border: 1px solid rgba(0,0,0,0.04);
+}
+
+.no-reports{
+  padding: 12px;
+  color: #666;
+}
+
+@keyframes fadeIn{
+  from{opacity:0}
+  to{opacity:1}
+}
